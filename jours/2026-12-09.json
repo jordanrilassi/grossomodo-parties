@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-09",
+  "numero": 1,
+  "theme": "quotidien",
+  "theme_libelle": "Vie quotidienne",
+  "periode": null,
+  "questions": [
+    {
+      "id": "manuel:0003",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien d'animaux de compagnie vivent en France métropolitaine ?",
+      "unite": "animaux",
+      "reponse": 73400000,
+      "min": 1200000,
+      "max": 120000000,
+      "anecdote": "60 % des Français ont au moins un animal, et 54 % un chien ou un chat.",
+      "source": {
+        "nom": "Baromètre FACCO-Odoxa 2025-2026",
+        "url": "https://www.lessentiel.fr/animaux/2026-06-10/la-france-compte-734-millions-danimaux-de-compagnie-22612",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0005",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de petites filles ont été prénommées Louise en 2025, le prénom féminin n° 1 ?",
+      "unite": "bébés",
+      "reponse": 3075,
+      "min": 470,
+      "max": 47000,
+      "anecdote": "C'est à peine 1,07 % des petites filles nées en 2025 : les prénoms n'ont jamais été aussi variés.",
+      "source": {
+        "nom": "Insee, Fichier des prénoms (analyse B. Coulmont)",
+        "url": "https://coulmont.com/varia/2026/2026-prenoms-rapport.pdf",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0008",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de vaches y avait-il en France en 2025 ?",
+      "unite": "vaches",
+      "reponse": 6400000,
+      "min": 1800000,
+      "max": 180000000,
+      "anecdote": "Il y en avait 7,5 millions dix ans plus tôt.",
+      "source": {
+        "nom": "Agreste, via Pleinchamp",
+        "url": "https://www.pleinchamp.com/actualite/sur-fond-de-decapitalisation-les-elevages-specialises-en-bovins-toujours-plus-specialises",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0001",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de communes compte la France (métropole et DOM) au 1er janvier 2026 ?",
+      "unite": "communes",
+      "reponse": 34875,
+      "min": 2200,
+      "max": 220000,
+      "anecdote": "Le nombre n'a pas bougé depuis 2025 : la loi interdit de créer des communes nouvelles l'année qui précède les municipales.",
+      "source": {
+        "nom": "DGCL, périmètre des communes 2026",
+        "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/OFGL/2026/Annexes%206%20%C3%A0%208.pdf",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "manuel:0004",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien d'habitants compte la ville de Nantes (population municipale) ?",
+      "unite": "habitants",
+      "reponse": 327734,
+      "min": 9600,
+      "max": 960000,
+      "anecdote": "Environ 5 000 habitants au km².",
+      "source": {
+        "nom": "Banatic / Insee, population en vigueur au 1er janvier 2026",
+        "url": "https://www.banatic.interieur.gouv.fr/commune/44109-Nantes",
+        "date": "2026"
+      }
+    }
+  ]
+}
