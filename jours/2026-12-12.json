@@ -38,18 +38,18 @@
       }
     },
     {
-      "id": "redige:france:0079",
+      "id": "redige:france:0084",
       "theme": "france",
       "periode": null,
-      "question": "Combien de miroirs recouvrent les arcades de la galerie des Glaces de Versailles ?",
-      "unite": "miroirs",
-      "reponse": 357,
-      "min": 5.2,
-      "max": 520,
-      "anecdote": "Ces 357 miroirs, posés sur 17 arcades, devaient prouver que la France pouvait rivaliser avec le monopole vénitien du verre.",
+      "question": "Combien de visiteurs le site du Mont-Saint-Michel a-t-il accueillis en 2025 ?",
+      "unite": "visiteurs",
+      "reponse": 2794000,
+      "min": 39000,
+      "max": 3900000,
+      "anecdote": "Le site peut recevoir jusqu'à 30 000 visiteurs en une journée de haute saison, sur seulement 7 hectares.",
       "source": {
-        "nom": "Château de Versailles – La galerie des Glaces",
-        "url": "https://en.chateauversailles.fr/discover/estate/palace/hall-mirrors",
+        "nom": "L'Écho Touristique (chiffres Normandinamik / CCI Normandie)",
+        "url": "https://www.lechotouristique.com/article/mont-saint-michel-28-millions-de-visiteurs-en-2025",
         "date": "2025"
       }
     },
@@ -70,18 +70,18 @@
       }
     },
     {
-      "id": "redige:france:0094",
+      "id": "redige:france:0095",
       "theme": "france",
       "periode": null,
-      "question": "Combien de visiteurs Disneyland Park (Paris) a-t-il accueillis en 2025, hors parc Disney Adventure World ?",
+      "question": "Combien de visiteurs Notre-Dame a-t-elle reçus entre sa réouverture (7/12/2024) et décembre 2025 ?",
       "unite": "visiteurs",
-      "reponse": 10800000,
-      "min": 580000,
-      "max": 58000000,
-      "anecdote": "C'est le parc à thème le plus visité d'Europe, loin devant Europa-Park (environ 6,25 millions de visiteurs).",
+      "reponse": 11000000,
+      "min": 550000,
+      "max": 55000000,
+      "anecdote": "Cela représente environ 30 000 visiteurs par jour en moyenne, et 6 millions étaient déjà atteints après six mois.",
       "source": {
-        "nom": "TEA/AECOM Global Experience Index 2025 (via Attractions Magazine)",
-        "url": "https://attractionsmagazine.com/2025-theme-park-attendance-tea-index/",
+        "nom": "RTBF – Plus de 11 millions de personnes ont visité Notre-Dame de Paris depuis sa réouverture",
+        "url": "https://www.rtbf.be/article/plus-de-11-millions-de-personnes-ont-visite-notre-dame-de-paris-depuis-sa-reouverture-11643219",
         "date": "2025"
       }
     }

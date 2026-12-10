@@ -54,35 +54,35 @@
       }
     },
     {
-      "id": "manuel:0008",
+      "id": "redige:quotidien:0001",
       "theme": "quotidien",
       "periode": null,
-      "question": "Combien de vaches y avait-il en France en 2025 ?",
-      "unite": "vaches",
-      "reponse": 6400000,
-      "min": 1200000,
-      "max": 120000000,
-      "anecdote": "Il y en avait 7,5 millions dix ans plus tôt.",
+      "question": "Combien d'œufs chaque Français mange-t-il en moyenne par an (coquille et ovoproduits, 2024) ?",
+      "unite": "œufs par an",
+      "reponse": 228,
+      "min": 44,
+      "max": 4400,
+      "anecdote": "Soit environ 4 œufs par semaine, et 35 % de ces œufs sont consommés sous forme d'ovoproduits, dans les produits industriels.",
       "source": {
-        "nom": "Agreste, via Pleinchamp",
-        "url": "https://www.pleinchamp.com/actualite/sur-fond-de-decapitalisation-les-elevages-specialises-en-bovins-toujours-plus-specialises",
-        "date": "2025"
+        "nom": "FranceAgriMer, fiche filière œufs de consommation et ovoproduits",
+        "url": "https://www.franceagrimer.fr/sites/default/files/2026-02/33_FICHE_FILIERE_OEUF_2026_0.pdf",
+        "date": "2024"
       }
     },
     {
-      "id": "redige:insolite:0183",
+      "id": "redige:insolite:0033",
       "theme": "insolite",
       "periode": null,
-      "question": "Quel est le diamètre, en centimètres, de la plus grosse bulle de chewing-gum soufflée (record Guinness) ?",
-      "unite": "centimètres",
-      "reponse": 50.8,
-      "min": 1.4,
-      "max": 140,
-      "anecdote": "Chad Fell a soufflé cette bulle en 2004 sans les mains, avec trois chewing-gums Dubble Bubble. Elle faisait plus du double d'un ballon de basket.",
+      "question": "Combien de sapins de Noël naturels les Français ont-ils achetés en 2024 ?",
+      "unite": "sapins",
+      "reponse": 4900000,
+      "min": 3400000,
+      "max": 340000000,
+      "anecdote": "Le Nordmann représente environ 78 % des sapins naturels achetés en France, loin devant l'épicéa (18 %).",
       "source": {
-        "nom": "Guinness World Records – Largest bubblegum bubble blown",
-        "url": "https://www.guinnessworldrecords.com/world-records/largest-bubblegum-bubble-blown",
-        "date": "2004"
+        "nom": "FranceAgriMer / Kantar / VALHOR – Rapport Sapins 2024",
+        "url": "https://www.franceagrimer.fr/content/download/77103/document/Rapport_Sapins_2024.pdf",
+        "date": "2024"
       }
     }
   ]

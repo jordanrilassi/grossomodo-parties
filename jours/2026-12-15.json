@@ -6,19 +6,19 @@
   "periode": null,
   "questions": [
     {
-      "id": "redige:animaux:0044",
+      "id": "redige:animaux:0119",
       "theme": "animaux",
       "periode": null,
-      "question": "Selon le ZooParc de Beauval, combien d'espèces animales y sont présentées ?",
-      "unite": "espèces",
-      "reponse": 800,
-      "min": 22,
-      "max": 2200,
-      "anecdote": "Le ZooParc de Beauval, dans le Loir-et-Cher, héberge plus de 35 000 animaux sur environ 44 hectares.",
+      "question": "Combien de mois dure en moyenne la gestation d'une éléphante d'Afrique ?",
+      "unite": "mois",
+      "reponse": 22,
+      "min": 4.2,
+      "max": 420,
+      "anecdote": "Presque deux ans de gestation : c'est la plus longue de tous les mammifères terrestres, soit plus du double de celle d'une femme.",
       "source": {
-        "nom": "ZooParc de Beauval – Les animaux",
-        "url": "https://www.zoobeauval.com/en/zooparc/animals",
-        "date": "2025"
+        "nom": "Futura-Sciences",
+        "url": "https://www.futura-sciences.com/planete/questions-reponses/nature-gestation-elephants-baleines-elle-aussi-longue-2542/",
+        "date": "2024"
       }
     },
     {
@@ -38,19 +38,19 @@
       }
     },
     {
-      "id": "redige:animaux:0124",
+      "id": "redige:animaux:0123",
       "theme": "animaux",
       "periode": null,
-      "question": "Quelle distance, en mètres, le chat Oscar a-t-il franchie d'un seul saut, record Guinness du chat ?",
-      "unite": "m",
-      "reponse": 2.58,
-      "min": 0.95,
-      "max": 95,
-      "anecdote": "Oscar, chat de Dallas, a battu le record de Sputnik (2,29 m, 2024) après deux ans d'entraînement.",
+      "question": "Combien de pandas géants sauvages le 4e recensement chinois (2011-2014) a-t-il comptés ?",
+      "unite": "pandas",
+      "reponse": 1864,
+      "min": 27,
+      "max": 2700,
+      "anecdote": "Le recensement précédent en avait compté 1 596 : l'effectif a augmenté d'environ 17 %, mais la zone prospectée était plus vaste.",
       "source": {
-        "nom": "Guinness World Records – Longest jump by a cat",
-        "url": "https://www.guinnessworldrecords.com/world-records/111847-longest-jump-by-a-cat",
-        "date": "2025"
+        "nom": "PBS NewsHour (avec WWF)",
+        "url": "https://www.pbs.org/newshour/world/china-reports-increase-wild-panda-population",
+        "date": "2015"
       }
     },
     {

@@ -22,50 +22,50 @@
       }
     },
     {
-      "id": "manuel:0003",
+      "id": "redige:quotidien:0002",
       "theme": "quotidien",
       "periode": null,
-      "question": "Combien d'animaux de compagnie vivent en France métropolitaine ?",
-      "unite": "animaux",
-      "reponse": 73400000,
-      "min": 1900000,
-      "max": 190000000,
-      "anecdote": "60 % des Français ont au moins un animal, et 54 % un chien ou un chat.",
+      "question": "Combien de litres d'eau potable un Français consomme-t-il en moyenne par jour à son domicile (2023) ?",
+      "unite": "litres par jour",
+      "reponse": 145,
+      "min": 7.8,
+      "max": 780,
+      "anecdote": "145 litres par jour, cela fait environ 53 m³ par an et par habitant, un peu moins qu'en 2022 (54 m³).",
       "source": {
-        "nom": "Baromètre FACCO-Odoxa 2025-2026",
-        "url": "https://www.lessentiel.fr/animaux/2026-06-10/la-france-compte-734-millions-danimaux-de-compagnie-22612",
+        "nom": "Observatoire national des services d'eau et d'assainissement (SISPEA) / ADEME",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/conso/astuces-economiser-leau-a-maison-alleger-factures",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:quotidien:0009",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de minutes par jour les internautes français passent-ils en moyenne sur internet en 2025 ?",
+      "unite": "minutes par jour",
+      "reponse": 181,
+      "min": 64,
+      "max": 6400,
+      "anecdote": "Soit 3 h 01 par jour, contre 2 h 40 en 2024. Le mobile représente 80 % de ce temps, contre 66 % en 2020.",
+      "source": {
+        "nom": "Médiamétrie, L'Année Internet 2025 (via CB News)",
+        "url": "https://www.cbnews.fr/etudes/internet-francais-accelere-plus-temps-plus-mobile-plus-ia-mediametrie",
         "date": "2025"
       }
     },
     {
-      "id": "manuel:0002",
+      "id": "manuel:0001",
       "theme": "quotidien",
       "periode": null,
-      "question": "Combien de bébés sont nés en France en 2025 ?",
-      "unite": "naissances",
-      "reponse": 643905,
-      "min": 220000,
-      "max": 22000000,
-      "anecdote": "En 2025, pour la première fois depuis 1945, la France a compté plus de décès que de naissances.",
+      "question": "Combien de communes compte la France (métropole et DOM) au 1er janvier 2026 ?",
+      "unite": "communes",
+      "reponse": 34875,
+      "min": 6500,
+      "max": 650000,
+      "anecdote": "Le nombre n'a pas bougé depuis 2025 : la loi interdit de créer des communes nouvelles l'année qui précède les municipales.",
       "source": {
-        "nom": "Insee Focus n° 383",
-        "url": "https://www.insee.fr/fr/statistiques/9017867",
-        "date": "2025"
-      }
-    },
-    {
-      "id": "manuel:0004",
-      "theme": "quotidien",
-      "periode": null,
-      "question": "Combien d'habitants compte la ville de Nantes (population municipale) ?",
-      "unite": "habitants",
-      "reponse": 327734,
-      "min": 64000,
-      "max": 6400000,
-      "anecdote": "Environ 5 000 habitants au km².",
-      "source": {
-        "nom": "Banatic / Insee, population en vigueur au 1er janvier 2026",
-        "url": "https://www.banatic.interieur.gouv.fr/commune/44109-Nantes",
+        "nom": "DGCL, périmètre des communes 2026",
+        "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/OFGL/2026/Annexes%206%20%C3%A0%208.pdf",
         "date": "2026"
       }
     },

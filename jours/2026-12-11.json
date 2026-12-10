@@ -70,19 +70,19 @@
       }
     },
     {
-      "id": "redige:corps:0201",
+      "id": "redige:corps:0206",
       "theme": "corps",
       "periode": null,
-      "question": "Environ combien de neurones, en milliards, compte un cerveau humain adulte ?",
-      "unite": "milliards",
-      "reponse": 86,
-      "min": 2.4,
-      "max": 240,
-      "anecdote": "Longtemps estimé à 100 milliards, le chiffre a été ramené à environ 86 milliards par un comptage de 2009.",
+      "question": "Quel âge a eu Ethel Caterham, doyenne de l'humanité, à son anniversaire d'août 2026 ?",
+      "unite": "ans",
+      "reponse": 117,
+      "min": 6,
+      "max": 600,
+      "anecdote": "Née en 1909, elle est la première Britannique à atteindre 117 ans ; le record absolu reste à Jeanne Calment (122 ans).",
       "source": {
-        "nom": "Azevedo et al., Journal of Comparative Neurology (PubMed)",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/19226510/",
-        "date": "2009"
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/news/2026/8/worlds-oldest-person-ethel-caterham-becomes-first-ever-brit-to-reach-age-117",
+        "date": "2026"
       }
     }
   ]

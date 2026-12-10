@@ -22,67 +22,67 @@
       }
     },
     {
-      "id": "redige:sport:0048",
+      "id": "manuel:0014",
       "theme": "sport",
       "periode": null,
-      "question": "Quelle distance, en km, l'Audi victorieuse des 24 Heures du Mans 2010 a-t-elle parcourue ?",
+      "question": "Quelle était la distance totale du Tour de France 2026 ?",
       "unite": "km",
-      "reponse": 5410.7,
-      "min": 3600,
-      "max": 360000,
-      "anecdote": "Cette Audi a battu de 75 km le record de 1971 (Porsche 917K, 5335 km), en roulant à plus de 225 km/h de moyenne.",
+      "reponse": 3333,
+      "min": 2300,
+      "max": 230000,
+      "anecdote": "Départ de Barcelone, 21 étapes et 54 450 m de dénivelé positif.",
       "source": {
-        "nom": "Audi MediaCenter",
-        "url": "https://www.audi-mediacenter.com/en/press-releases/flashback-le-mans-2010-and-the-distance-record-3550",
-        "date": "2010"
+        "nom": "BikeRadar, parcours 2026",
+        "url": "https://www.bikeradar.com/news/how-long-is-the-tour-de-france",
+        "date": "2026"
       }
     },
     {
-      "id": "redige:sport:0051",
+      "id": "manuel:0015",
       "theme": "sport",
       "periode": null,
-      "question": "Combien de licences la Fédération française de pétanque a-t-elle délivrées en 2025 ?",
+      "question": "Combien de licences la Fédération française de football a-t-elle enregistrées en 2023-2024 ?",
       "unite": "licences",
-      "reponse": 312100,
-      "min": 110000,
-      "max": 11000000,
-      "anecdote": "La pétanque comptait environ 226 000 licenciés en 2021 : la fédération a gagné près de 86 000 licences en quatre ans.",
+      "reponse": 2384192,
+      "min": 870000,
+      "max": 87000000,
+      "anecdote": "Un record, avec plus de 2 millions de pratiquants.",
       "source": {
-        "nom": "Insee, Licences sportives et autres titres de participation par fédération agréée (données annuelles 2025)",
-        "url": "https://www.insee.fr/fr/statistiques/2408252",
-        "date": "2025"
-      }
-    },
-    {
-      "id": "redige:sport:0054",
-      "theme": "sport",
-      "periode": null,
-      "question": "Combien de vélos neufs ont été vendus en France en 2024 ?",
-      "unite": "vélos",
-      "reponse": 1956700,
-      "min": 28000,
-      "max": 2800000,
-      "anecdote": "Cela fait environ un vélo neuf pour 35 habitants en un an, et les ventes ont reculé de 12 % en volume par rapport à 2023.",
-      "source": {
-        "nom": "Union Sport & Cycle – Observatoire du Cycle 2024",
-        "url": "https://www.transitionvelo.com/velo-et-societe/le-marche-du-velo-en-france-encore-en-recul-en-2024-dapres-lobservatoire-du-cycle/",
+        "nom": "FFF",
+        "url": "https://www.fff.fr/voir_plus/lnb7i9pry_1611739340168.html",
         "date": "2024"
       }
     },
     {
-      "id": "redige:sport:0055",
+      "id": "redige:sport:0049",
       "theme": "sport",
       "periode": null,
-      "question": "Quelle distance totale, en km, le tout premier Tour de France de 1903 faisait-il parcourir ?",
-      "unite": "km",
-      "reponse": 2428,
-      "min": 67,
-      "max": 6700,
-      "anecdote": "Six étapes seulement, mais de plus de 400 km pour la plupart : les coureurs roulaient une partie de la nuit.",
+      "question": "Combien de minutes a duré Santoro–Clément à Roland-Garros 2004, plus long match du tournoi ?",
+      "unite": "minutes",
+      "reponse": 393,
+      "min": 5.7,
+      "max": 570,
+      "anecdote": "Joué sur deux jours, ce match de 6h33 a battu le record de Corretja–Gumy (5h31, 1998) et reste le plus long de Roland-Garros.",
       "source": {
-        "nom": "Wikipédia, Tour de France 1903 (confirmé par Larousse)",
-        "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1903",
-        "date": "1903"
+        "nom": "Tennis Majors",
+        "url": "https://www.tennismajors.com/fr/nos-articles/le-jour-ou/25-mai-2004-le-jour-ou-santoro-et-clement-ont-ecrit-lhistoire-a-roland-garros-259782.html",
+        "date": "2004"
+      }
+    },
+    {
+      "id": "redige:sport:0053",
+      "theme": "sport",
+      "periode": null,
+      "question": "En combien de secondes Usain Bolt a-t-il établi le record du monde du 100 m à Berlin en 2009 ?",
+      "unite": "secondes",
+      "reponse": 9.58,
+      "min": 0.25,
+      "max": 25,
+      "anecdote": "Soit une vitesse moyenne d'environ 37,6 km/h sur la distance, réaction et démarrage compris.",
+      "source": {
+        "nom": "World Athletics",
+        "url": "https://worldathletics.org/records/all-time-toplists/sprints/100-metres/outdoor/men/senior",
+        "date": "2009"
       }
     }
   ]
