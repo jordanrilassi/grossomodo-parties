@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-10",
+  "numero": 1,
+  "theme": "gastronomie",
+  "theme_libelle": "Gastronomie",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:gastronomie:0006",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Selon l'Observatoire Fiducial 2026, quel est le prix moyen d'une baguette en boulangerie, en euros ?",
+      "unite": "euros",
+      "reponse": 1.12,
+      "min": 0.8,
+      "max": 80,
+      "anecdote": "Elle coûtait 1,10 € l'an dernier, et une boulangerie accueille en moyenne 295 clients par jour, contre 313 un an plus tôt.",
+      "source": {
+        "nom": "Observatoire FIDUCIAL 2026 de la boulangerie-pâtisserie",
+        "url": "https://www.fiducial.fr/Boulangeries-Patisseries-Chocolateries/blog/observatoire-fiducial-boulangerie-patisserie/observatoire-fiducial-2026-boulangerie-patisserie",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0004",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de kilos de fromage un Français consomme-t-il en moyenne par an (chiffres 2023) ?",
+      "unite": "kg par habitant et par an",
+      "reponse": 27.7,
+      "min": 0.74,
+      "max": 74,
+      "anecdote": "Seuls les Grecs en mangent plus : 31,1 kg par personne et par an.",
+      "source": {
+        "nom": "CNIEL – Dossier d'information 2025 (confirmé par FranceAgriMer, fiche filière lait de vache 2026)",
+        "url": "https://presse.filiere-laitiere.fr/download-pdf/699443c87fa3252b42034939",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0110",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de hot-dogs (avec pain) Joey Chestnut a-t-il avalés en 10 minutes au concours Nathan's de 2021 ?",
+      "unite": "hot-dogs",
+      "reponse": 76,
+      "min": 27,
+      "max": 2700,
+      "anecdote": "Cela fait plus de 7 hot-dogs avec leur pain par minute, pendant 10 minutes d'affilée.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/546576-most-hot-dogs-eaten-at-a-nathans-hot-dog-eating-contest-male",
+        "date": "2021"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0001",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de bouteilles de champagne ont été expédiées dans le monde en 2024 ?",
+      "unite": "bouteilles",
+      "reponse": 271400000,
+      "min": 4100000,
+      "max": 410000000,
+      "anecdote": "Plus de la moitié part à l'export : environ 56 % des bouteilles expédiées en 2024 ont quitté la France.",
+      "source": {
+        "nom": "Comité Champagne (bilan des expéditions 2024), recoupé avec le Ministère de l'Agriculture",
+        "url": "https://www.agriculture.gouv.fr/le-champagne-secrets-de-fabrication",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0109",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien pesait la plus grande planche de charcuterie du monde, dressée à Paris en 2026 ?",
+      "unite": "kg",
+      "reponse": 500.6,
+      "min": 330,
+      "max": 33000,
+      "anecdote": "Dressée aux Invalides par Michel et Augustin, elle dépasse d'environ 150 kg l'ancien record de Floride (349 kg, 2023).",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/news/commercial/2026/8/mouth-watering-charcuterie-board-in-paris-breaks-record-with-over-1000-pounds-of-food",
+        "date": "2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-21",
+  "numero": 12,
+  "theme": "voyage",
+  "theme_libelle": "Voyages",
+  "periode": null,
+  "questions": [
+    {
+      "id": "manuel:0011",
+      "theme": "voyage",
+      "periode": null,
+      "question": "À quelle vitesse le TGV a-t-il battu le record du monde sur rail, le 3 avril 2007 ?",
+      "unite": "km/h",
+      "reponse": 574.8,
+      "min": 410,
+      "max": 41000,
+      "anecdote": "Le précédent record, 515,3 km/h, datait de 1990 et appartenait déjà à un TGV.",
+      "source": {
+        "nom": "Alstom, communiqué du 3 avril 2007",
+        "url": "https://www.alstom.com/fr/press-releases-news/2007/4/574-8-km-h-nouveau-record-du-monde-etabli-a-13h13-le-3-avril-2007-20070403",
+        "date": "2007"
+      }
+    },
+    {
+      "id": "redige:voyage:0155",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Combien de km de pistes compte le domaine des 3 Vallées, le plus grand domaine skiable du monde ?",
+      "unite": "kilomètres",
+      "reponse": 600,
+      "min": 17,
+      "max": 1700,
+      "anecdote": "Les 3 Vallées doivent leur nom aux vallées de Saint-Bon, des Allues et des Belleville.",
+      "source": {
+        "nom": "Les 3 Vallées – dossier de presse, en chiffres",
+        "url": "https://press.les3vallees.com/en/guide/in-figures",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:voyage:0147",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Combien de visiteurs internationaux la France a-t-elle accueillis en 2025, en millions ?",
+      "unite": "millions de visiteurs",
+      "reponse": 102,
+      "min": 20,
+      "max": 2000,
+      "anecdote": "Avec plus de 100 millions d'arrivées, la France accueille environ 1,5 fois plus de visiteurs internationaux que d'habitants.",
+      "source": {
+        "nom": "Atout France / info.gouv.fr, bilan touristique 2025",
+        "url": "https://www.info.gouv.fr/actualite/tourisme-la-france-reste-la-premiere-destination-mondiale-en-2025",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:voyage:0156",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Combien d'heures a duré le record Guinness du tour du monde en vols réguliers (2024) ?",
+      "unite": "heures",
+      "reponse": 44.56,
+      "min": 8.8,
+      "max": 880,
+      "anecdote": "Trois voyageurs partis de Hong Kong ont fait le tour de la Terre en vols réguliers en moins de deux jours, en novembre 2024.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/63169-fastest-circumnavigation-on-scheduled-flights",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:voyage:0153",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Quelle était la longueur, en km, du record de bouchon entre Lyon et Paris en 1980 ?",
+      "unite": "kilomètres",
+      "reponse": 176,
+      "min": 9.3,
+      "max": 930,
+      "anecdote": "Ce bouchon, dû à la neige et aux retours de vacances d'hiver, a duré le 16 février 1980 et reste un record Guinness.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/62903-longest-traffic-jam",
+        "date": "1980"
+      }
+    }
+  ]
+}

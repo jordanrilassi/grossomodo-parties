@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-22",
+  "numero": 13,
+  "theme": "insolite",
+  "theme_libelle": "Insolite",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:insolite:0177",
+      "theme": "insolite",
+      "periode": null,
+      "question": "À quel âge est morte Jeanne Calment, doyenne de l'humanité et détentrice du record de longévité ?",
+      "unite": "ans",
+      "reponse": 122,
+      "min": 6.6,
+      "max": 660,
+      "anecdote": "Adolescente, elle a croisé Van Gogh à Arles, et elle a fumé jusqu'à 117 ans. Personne n'a vécu aussi longtemps depuis.",
+      "source": {
+        "nom": "Guinness World Records – Oldest person ever",
+        "url": "https://www.guinnessworldrecords.com/news/2024/2/oldest-person-ever-122-year-old-jeanne-calments-extraordinary-life-765016",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:insolite:0185",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Quelle hauteur, en mètres, atteignait le plus haut château de sable du monde, construit au Danemark en 2021 ?",
+      "unite": "mètres",
+      "reponse": 21.16,
+      "min": 15,
+      "max": 1500,
+      "anecdote": "Il a dépassé de plus de 3 m l'ancien record, un château allemand de 17,66 m bâti en 2019.",
+      "source": {
+        "nom": "Guinness World Records – Tallest sandcastle",
+        "url": "https://www.guinnessworldrecords.de/world-records/tallest-sandcastle",
+        "date": "2021"
+      }
+    },
+    {
+      "id": "redige:insolite:0182",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Quelle longueur totale font les ongles des deux mains de Diana Armstrong, record Guinness en 2022 ?",
+      "unite": "mètres",
+      "reponse": 13.07,
+      "min": 2.6,
+      "max": 260,
+      "anecdote": "Elle ne les coupe plus depuis 1997 : ils dépassent de plus de 5 m le précédent record féminin, celui d'Ayanna Williams.",
+      "source": {
+        "nom": "Guinness World Records – Longest fingernails on a pair of hands ever (female)",
+        "url": "https://www.guinnessworldrecords.com/world-records/longest-fingernails-(female)-ever",
+        "date": "2022"
+      }
+    },
+    {
+      "id": "redige:insolite:0036",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Combien de kilomètres de pavés compte Paris-Roubaix 2026 pour la course masculine ?",
+      "unite": "km",
+      "reponse": 54.8,
+      "min": 0.78,
+      "max": 78,
+      "anecdote": "La Trouée d'Arenberg, le secteur le plus célèbre, aligne à elle seule 2,3 km de pavés.",
+      "source": {
+        "nom": "Tour Magazin – Paris-Roubaix 2026 : tous les détails sur le parcours",
+        "url": "https://www.tour-magazin.de/fr/professionnel-cyclisme/course-du-jour/paris-roubaix-france/paris-roubaix-tous-les-details-sur-le-parcours-de-la-classique-des-paves-2026/",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:insolite:0034",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Combien de visiteurs Strasbourg Capitale de Noël (son marché de Noël) a-t-elle attirés en 2025 ?",
+      "unite": "visiteurs",
+      "reponse": 3050000,
+      "min": 85000,
+      "max": 8500000,
+      "anecdote": "Le record date de 2024, avec 3,4 millions de visiteurs, dont la moitié vit dans l'Eurométropole.",
+      "source": {
+        "nom": "Ville de Strasbourg – Strasbourg Capitale de Noël a attiré plus de 3 millions de personnes",
+        "url": "https://www.strasbourg.eu/-/strasbourg-capitale-de-noel-a-attire-plus-de-3-millions-de-personnes",
+        "date": "2025"
+      }
+    }
+  ]
+}

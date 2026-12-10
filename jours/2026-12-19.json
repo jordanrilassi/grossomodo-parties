@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-19",
+  "numero": 10,
+  "theme": "sciences",
+  "theme_libelle": "Sciences",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:sciences:0062",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle est la durée record d'apnée d'un homme, après respiration d'oxygène pur (2025), en minutes ?",
+      "unite": "minutes",
+      "reponse": 29.05,
+      "min": 20,
+      "max": 2000,
+      "anecdote": "Le Croate Vitomir Maričić a tenu 29 min 3 s sous l'eau, après dix minutes d'oxygène pur ; sans oxygène, son record est de 10 min 8 s.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/longest-time-breath-held-voluntarily-%28male%29",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:sciences:0065",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Combien d'os compte le squelette d'un adulte ?",
+      "unite": "os",
+      "reponse": 206,
+      "min": 3,
+      "max": 300,
+      "anecdote": "Un bébé naît avec environ 300 os: beaucoup se soudent en grandissant, notamment au crâne, au bassin et au sacrum.",
+      "source": {
+        "nom": "Futura-Sciences",
+        "url": "https://www.futura-sciences.com/sante/questions-reponses/corps-humain-os-squelette-os-compte-corps-humain-69/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:sciences:0058",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle longueur, en mètres, avait la plus longue chevelure féminine du Guinness (Xie Qiuping) ?",
+      "unite": "mètres",
+      "reponse": 5.627,
+      "min": 0.28,
+      "max": 28,
+      "anecdote": "Xie Qiuping a laissé pousser ses cheveux dès 1973, à 13 ans. Ils ont été mesurés en 2004.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/longest-hair-female",
+        "date": "2004"
+      }
+    },
+    {
+      "id": "redige:sciences:0060",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle hauteur, en mètres, mesurait Hyperion, le plus grand arbre vivant du monde, en 2019 ?",
+      "unite": "mètres",
+      "reponse": 116.07,
+      "min": 41,
+      "max": 4100,
+      "anecdote": "Ce séquoia de Californie dépasse la statue de la Liberté (93 m, socle compris) et les tours de Notre-Dame (69 m).",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/tallest-tree-living",
+        "date": "2019"
+      }
+    },
+    {
+      "id": "redige:sciences:0057",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Combien de fois le cœur d'un adulte bat-il en moyenne en 24 heures ?",
+      "unite": "battements",
+      "reponse": 100000,
+      "min": 2800,
+      "max": 280000,
+      "anecdote": "À 70 pulsations par minute, votre cœur bat environ 100 000 fois par jour, soit près de 37 millions de fois par an.",
+      "source": {
+        "nom": "Fédération française de cardiologie – Cœur de seniors",
+        "url": "https://www.fedecardio.org/wp-content/uploads/2021/03/2020-Coeur-de-seniors-Web_0.pdf",
+        "date": "2020"
+      }
+    }
+  ]
+}

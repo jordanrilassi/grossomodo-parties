@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-15",
+  "numero": 6,
+  "theme": "animaux",
+  "theme_libelle": "Animaux",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:animaux:0044",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Selon le ZooParc de Beauval, combien d'espèces animales y sont présentées ?",
+      "unite": "espèces",
+      "reponse": 800,
+      "min": 22,
+      "max": 2200,
+      "anecdote": "Le ZooParc de Beauval, dans le Loir-et-Cher, héberge plus de 35 000 animaux sur environ 44 hectares.",
+      "source": {
+        "nom": "ZooParc de Beauval – Les animaux",
+        "url": "https://www.zoobeauval.com/en/zooparc/animals",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:animaux:0117",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quel âge a atteint Creme Puff, la chatte la plus âgée jamais enregistrée par Guinness ?",
+      "unite": "ans",
+      "reponse": 38,
+      "min": 25,
+      "max": 2500,
+      "anecdote": "Née en 1967 à Austin (Texas), elle est morte en 2005, à 38 ans et 3 jours, chez son maître Jake Perry.",
+      "source": {
+        "nom": "Guinness World Records – Oldest cat ever",
+        "url": "https://www.guinnessworldrecords.com/world-records/oldest-cat-ever",
+        "date": "2005"
+      }
+    },
+    {
+      "id": "redige:animaux:0124",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quelle distance, en mètres, le chat Oscar a-t-il franchie d'un seul saut, record Guinness du chat ?",
+      "unite": "m",
+      "reponse": 2.58,
+      "min": 0.95,
+      "max": 95,
+      "anecdote": "Oscar, chat de Dallas, a battu le record de Sputnik (2,29 m, 2024) après deux ans d'entraînement.",
+      "source": {
+        "nom": "Guinness World Records – Longest jump by a cat",
+        "url": "https://www.guinnessworldrecords.com/world-records/111847-longest-jump-by-a-cat",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:animaux:0039",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quelle taille, en mètres, avait George, la plus grande girafe jamais enregistrée par Guinness ?",
+      "unite": "mètres",
+      "reponse": 5.8,
+      "min": 0.31,
+      "max": 31,
+      "anecdote": "Venu du Kenya au zoo de Chester, George, à neuf ans, touchait presque de ses cornes le toit de 6,1 m de sa maison.",
+      "source": {
+        "nom": "Guinness World Records – Tallest giraffe ever",
+        "url": "https://www.guinnessworldrecords.com/world-records/464584-tallest-giraffe-ever",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:animaux:0038",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quel âge a Jonathan, tortue des Seychelles et plus vieil animal terrestre vivant, selon Guinness en 2026 ?",
+      "unite": "ans",
+      "reponse": 194,
+      "min": 5.3,
+      "max": 530,
+      "anecdote": "Arrivé des Seychelles à Sainte-Hélène en 1882, Jonathan était déjà adulte, avec au moins 50 ans.",
+      "source": {
+        "nom": "Guinness World Records – Oldest land animal (living)",
+        "url": "https://www.guinnessworldrecords.com/world-records/511806-oldest-living-land-animal",
+        "date": "2026"
+      }
+    }
+  ]
+}

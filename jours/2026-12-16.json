@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-16",
+  "numero": 7,
+  "theme": "quotidien",
+  "theme_libelle": "Vie quotidienne",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:quotidien:0005",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de minutes de vidéo par jour chaque Français regarde-t-il en moyenne en 2025 ?",
+      "unite": "minutes par jour",
+      "reponse": 254,
+      "min": 3.5,
+      "max": 350,
+      "anecdote": "Soit 4 h 14 d'images par jour, dont 61 % devant la télévision en direct.",
+      "source": {
+        "nom": "Médiamétrie, L'Année TV/Vidéo 2025",
+        "url": "https://www.mediametrie.fr/en/year-tvvideo-2025",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0003",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien d'animaux de compagnie vivent en France métropolitaine ?",
+      "unite": "animaux",
+      "reponse": 73400000,
+      "min": 1900000,
+      "max": 190000000,
+      "anecdote": "60 % des Français ont au moins un animal, et 54 % un chien ou un chat.",
+      "source": {
+        "nom": "Baromètre FACCO-Odoxa 2025-2026",
+        "url": "https://www.lessentiel.fr/animaux/2026-06-10/la-france-compte-734-millions-danimaux-de-compagnie-22612",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0002",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de bébés sont nés en France en 2025 ?",
+      "unite": "naissances",
+      "reponse": 643905,
+      "min": 220000,
+      "max": 22000000,
+      "anecdote": "En 2025, pour la première fois depuis 1945, la France a compté plus de décès que de naissances.",
+      "source": {
+        "nom": "Insee Focus n° 383",
+        "url": "https://www.insee.fr/fr/statistiques/9017867",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0004",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien d'habitants compte la ville de Nantes (population municipale) ?",
+      "unite": "habitants",
+      "reponse": 327734,
+      "min": 64000,
+      "max": 6400000,
+      "anecdote": "Environ 5 000 habitants au km².",
+      "source": {
+        "nom": "Banatic / Insee, population en vigueur au 1er janvier 2026",
+        "url": "https://www.banatic.interieur.gouv.fr/commune/44109-Nantes",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:quotidien:0006",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de garçons nés en France en 2025 ont été prénommés Gabriel ?",
+      "unite": "garçons",
+      "reponse": 4625,
+      "min": 3300,
+      "max": 330000,
+      "anecdote": "Gabriel devance le deuxième, Noah, de plus de 1 100 naissances.",
+      "source": {
+        "nom": "Insee, fichier des prénoms 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8595099",
+        "date": "2025"
+      }
+    }
+  ]
+}

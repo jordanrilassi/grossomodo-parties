@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-18",
+  "numero": 9,
+  "theme": "monde",
+  "theme_libelle": "Le monde",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:monde:0165",
+      "theme": "monde",
+      "periode": null,
+      "question": "Quelle est la hauteur totale du Burj Khalifa, à Dubaï, en mètres ?",
+      "unite": "mètres",
+      "reponse": 828,
+      "min": 300,
+      "max": 30000,
+      "anecdote": "Il mesure environ deux fois et demie la hauteur de la tour Eiffel (330 m, antennes comprises).",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/records/hall-of-fame/burj-khalifa-tallest-building-in-the-world",
+        "date": "2010"
+      }
+    },
+    {
+      "id": "redige:monde:0164",
+      "theme": "monde",
+      "periode": null,
+      "question": "À quelle profondeur, en mètres, se trouve le point le plus profond des océans, dans la fosse des Mariannes ?",
+      "unite": "mètres",
+      "reponse": 10935,
+      "min": 160,
+      "max": 16000,
+      "anecdote": "Si l'on posait l'Everest (8 849 m) au fond, son sommet resterait recouvert d'environ 2 000 m d'eau.",
+      "source": {
+        "nom": "NOAA Ocean Explorer",
+        "url": "https://oceanexplorer.noaa.gov/?p=1795",
+        "date": "2021"
+      }
+    },
+    {
+      "id": "redige:monde:0166",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien de vols commerciaux Flightradar24 a-t-il suivis dans le monde le 23 juillet 2026 ?",
+      "unite": "vols",
+      "reponse": 153359,
+      "min": 28000,
+      "max": 2800000,
+      "anecdote": "Cela fait plus de 100 vols par minute, jour et nuit, et le record de 2023 (137 225 vols) a été battu de près de 12 %.",
+      "source": {
+        "nom": "Flightradar24 (via Airways Magazine)",
+        "url": "https://airwaysmag.com/new-post/flightradar24-record-commercial-flights-july-2026",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:monde:0159",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien d'êtres humains ont utilisé internet dans le monde en 2025 (estimation de l'UIT) ?",
+      "unite": "milliards de personnes",
+      "reponse": 6,
+      "min": 0.32,
+      "max": 32,
+      "anecdote": "Environ 2,2 milliards de personnes restent hors ligne en 2025, soit à peu près un habitant de la planète sur quatre.",
+      "source": {
+        "nom": "UIT, Facts and Figures 2025",
+        "url": "https://www.itu.int/en/mediacentre/Pages/PR-2025-11-17-Facts-and-Figures.aspx",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:monde:0161",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien d'humains vivent sur Terre à la mi-2026, selon les projections de l'ONU ?",
+      "unite": "milliards d'habitants",
+      "reponse": 8.3,
+      "min": 5.9,
+      "max": 590,
+      "anecdote": "La Terre gagne environ 69 millions d'habitants par an, soit à peu près la population de la France.",
+      "source": {
+        "nom": "ONU – World Population Prospects 2024 (via Worldometers)",
+        "url": "https://www.worldometers.info/fr/demographie/demographie-mondiale/",
+        "date": "2026"
+      }
+    }
+  ]
+}

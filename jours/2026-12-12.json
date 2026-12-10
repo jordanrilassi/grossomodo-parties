@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-12",
+  "numero": 3,
+  "theme": "france",
+  "theme_libelle": "La France",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:france:0085",
+      "theme": "france",
+      "periode": null,
+      "question": "Quelle est la longueur totale du tunnel sous la Manche, entre Calais et Folkestone, en kilomètres ?",
+      "unite": "km",
+      "reponse": 50.5,
+      "min": 9.5,
+      "max": 950,
+      "anecdote": "Seuls 37,9 km sont sous la mer, ce qui en fait la plus longue section sous-marine au monde, à 75 m sous le niveau de la mer au maximum.",
+      "source": {
+        "nom": "LeShuttle (Getlink) – Le tunnel sous la Manche (confirmé par Eurostar et Universalis)",
+        "url": "https://www.leshuttle.com/fr-fr/decouvrir/pourquoi-choisir-leshuttle/construire/le-tunnel-sous-la-manche",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0087",
+      "theme": "france",
+      "periode": null,
+      "question": "Quelle longueur, en mètres, mesurait la plus longue baguette du monde, cuite à Suresnes en 2024 ?",
+      "unite": "mètres",
+      "reponse": 140.53,
+      "min": 96,
+      "max": 9600,
+      "anecdote": "Les boulangers français ont repris le titre à l'Italie, qui détenait 132,62 m depuis 2019.",
+      "source": {
+        "nom": "Guinness World Records – Longest baguette",
+        "url": "https://www.guinnessworldrecords.com/world-records/longest-baguette",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:france:0079",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de miroirs recouvrent les arcades de la galerie des Glaces de Versailles ?",
+      "unite": "miroirs",
+      "reponse": 357,
+      "min": 5.2,
+      "max": 520,
+      "anecdote": "Ces 357 miroirs, posés sur 17 arcades, devaient prouver que la France pouvait rivaliser avec le monopole vénitien du verre.",
+      "source": {
+        "nom": "Château de Versailles – La galerie des Glaces",
+        "url": "https://en.chateauversailles.fr/discover/estate/palace/hall-mirrors",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0089",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de personnes ont terminé le Marathon de Paris 2025, un record européen ?",
+      "unite": "finishers",
+      "reponse": 55499,
+      "min": 1600,
+      "max": 160000,
+      "anecdote": "C'est 1 324 finishers de plus qu'en 2024 (54 175), et plus de la moitié des partants couraient leur premier marathon.",
+      "source": {
+        "nom": "RunBlogRun – Paris Marathon 2025 finishers",
+        "url": "https://www.runblogrun.com/2025/04/new-european-marathon-record-for-number-of-finishers-schneider-electric-paris-marathon-has-55499-finishers.html",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0094",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de visiteurs Disneyland Park (Paris) a-t-il accueillis en 2025, hors parc Disney Adventure World ?",
+      "unite": "visiteurs",
+      "reponse": 10800000,
+      "min": 580000,
+      "max": 58000000,
+      "anecdote": "C'est le parc à thème le plus visité d'Europe, loin devant Europa-Park (environ 6,25 millions de visiteurs).",
+      "source": {
+        "nom": "TEA/AECOM Global Experience Index 2025 (via Attractions Magazine)",
+        "url": "https://attractionsmagazine.com/2025-theme-park-attendance-tea-index/",
+        "date": "2025"
+      }
+    }
+  ]
+}

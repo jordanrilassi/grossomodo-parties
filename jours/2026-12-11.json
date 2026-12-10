@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-11",
+  "numero": 2,
+  "theme": "corps",
+  "theme_libelle": "Corps humain",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:corps:0197",
+      "theme": "corps",
+      "periode": null,
+      "question": "En combien de minutes Sabastian Sawe a-t-il couru le marathon de Londres 2026, record du monde ?",
+      "unite": "minutes",
+      "reponse": 119.5,
+      "min": 82,
+      "max": 8200,
+      "anecdote": "Premier homme sous les 2 h en course officielle, 65 secondes de moins que le record de Kiptum (2023), à plus de 21 km/h de moyenne.",
+      "source": {
+        "nom": "World Athletics",
+        "url": "https://worldathletics.org/news/report/sawe-two-hour-assefa-world-record-london-marathon",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:corps:0198",
+      "theme": "corps",
+      "periode": null,
+      "question": "Combien de minutes le record du monde Guinness de planche (gainage) masculin dure-t-il ?",
+      "unite": "minutes",
+      "reponse": 579,
+      "min": 110,
+      "max": 11000,
+      "anecdote": "Le Tchèque Josef Šálek a battu en 2023 l'Australien Daniel Scali (9 h 30 min 1 s) d'environ 8 minutes.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/longest-time-in-an-abdominal-plank-position",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:corps:0199",
+      "theme": "corps",
+      "periode": null,
+      "question": "Combien d'heures un homme a-t-il tenu entouré de glace jusqu'au cou pour un record Guinness en mai 2026 ?",
+      "unite": "heures",
+      "reponse": 5.13,
+      "min": 1.9,
+      "max": 190,
+      "anecdote": "Le Polonais Wojciech Pruński a tenu 5 h 8 min 2 s dans une caisse remplie de glace, à Słupca, le 31 mai 2026.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/24052-full-body-contact-ice-endurance",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:corps:0200",
+      "theme": "corps",
+      "periode": null,
+      "question": "Combien de jours de suite Randy Gardner, 17 ans, est-il resté éveillé en 1964 ?",
+      "unite": "jours",
+      "reponse": 11,
+      "min": 0.15,
+      "max": 15,
+      "anecdote": "Soit 264 heures sans dormir : ce lycéen californien a ensuite dormi un peu plus de 14 heures d'affilée.",
+      "source": {
+        "nom": "NPR",
+        "url": "https://www.npr.org/2024/01/28/1227217274/sleep-deprivation-record",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:corps:0201",
+      "theme": "corps",
+      "periode": null,
+      "question": "Environ combien de neurones, en milliards, compte un cerveau humain adulte ?",
+      "unite": "milliards",
+      "reponse": 86,
+      "min": 2.4,
+      "max": 240,
+      "anecdote": "Longtemps estimé à 100 milliards, le chiffre a été ramené à environ 86 milliards par un comptage de 2009.",
+      "source": {
+        "nom": "Azevedo et al., Journal of Comparative Neurology (PubMed)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/19226510/",
+        "date": "2009"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-17",
+  "numero": 8,
+  "theme": "culture",
+  "theme_libelle": "Écrans et culture",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:culture:0002",
+      "theme": "culture",
+      "periode": null,
+      "question": "Combien d'exemplaires d'Astérix en Lusitanie ont été vendus en France en 2025 ?",
+      "unite": "exemplaires",
+      "reponse": 1650722,
+      "min": 580000,
+      "max": 58000000,
+      "anecdote": "Paru le 23 octobre 2025, ce 41e album a été tiré à 5 millions d'exemplaires et a dépassé le million de ventes en moins de trois semaines.",
+      "source": {
+        "nom": "Livres Hebdo (NielsenIQ BookData - GfK)",
+        "url": "https://www.livreshebdo.fr/article/les-20-bandes-dessinees-et-mangas-les-plus-vendus-en-2025",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:culture:0004",
+      "theme": "culture",
+      "periode": null,
+      "question": "Combien d'épisodes de Plus belle la vie ont été diffusés sur France 3 entre 2004 et 2022 ?",
+      "unite": "épisodes",
+      "reponse": 4665,
+      "min": 250,
+      "max": 25000,
+      "anecdote": "Le dernier épisode a été diffusé le 18 novembre 2022 sur France 3, après 18 saisons.",
+      "source": {
+        "nom": "Made in Marseille",
+        "url": "https://madeinmarseille.net/?p=126244",
+        "date": "2022"
+      }
+    },
+    {
+      "id": "redige:culture:0007",
+      "theme": "culture",
+      "periode": null,
+      "question": "Combien de nouveaux mots, sens et expressions entrent dans le Petit Larousse illustré, édition 2026 ?",
+      "unite": "nouvelles entrées",
+      "reponse": 150,
+      "min": 2.2,
+      "max": 220,
+      "anecdote": "Parmi les nouveautés de l'édition 2026 : « streamer », « bot », « padel », « glamping » et même des termes liés aux Jeux paralympiques.",
+      "source": {
+        "nom": "Livres Hebdo",
+        "url": "https://www.livreshebdo.fr/article/150-nouveaux-mots-integrent-le-petit-larousse-illustre-2026",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:culture:0006",
+      "theme": "culture",
+      "periode": null,
+      "question": "Combien de marches les stars gravissent-elles sur le tapis rouge du Festival de Cannes ?",
+      "unite": "marches",
+      "reponse": 24,
+      "min": 16,
+      "max": 1600,
+      "anecdote": "Ces 24 marches mènent à la salle Lumière du Palais des Festivals, où sont projetés les films en compétition.",
+      "source": {
+        "nom": "Festival de Cannes",
+        "url": "https://www.festival-cannes.com/en/2010/did-you-know-in-numbers/",
+        "date": "2010"
+      }
+    },
+    {
+      "id": "redige:culture:0001",
+      "theme": "culture",
+      "periode": null,
+      "question": "Combien d'entrées Bienvenue chez les Ch'tis a-t-il réalisées en salles en France (total, sortie 2008) ?",
+      "unite": "entrées",
+      "reponse": 20450000,
+      "min": 4000000,
+      "max": 400000000,
+      "anecdote": "Sorti en 2008, il a dépassé La Grande Vadrouille (environ 17 millions d'entrées en 1966) et reste le film français le plus vu en salles.",
+      "source": {
+        "nom": "Wikipédia / AlloCiné (box-office France)",
+        "url": "https://en.wikipedia.org/wiki/List_of_highest-grossing_films_in_France",
+        "date": "2008"
+      }
+    }
+  ]
+}

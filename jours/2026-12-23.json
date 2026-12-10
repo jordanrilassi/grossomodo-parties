@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-23",
+  "numero": 14,
+  "theme": "nature",
+  "theme_libelle": "Nature",
+  "periode": null,
+  "questions": [
+    {
+      "id": "manuel:0007",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quelle est la longueur de la Loire, plus long fleuve de France ?",
+      "unite": "km",
+      "reponse": 1006,
+      "min": 14,
+      "max": 1400,
+      "anecdote": "La Seine, deuxième, ne fait que 775 km.",
+      "source": {
+        "nom": "Sandre, via La Culture Générale",
+        "url": "https://www.laculturegenerale.com/plus-long-fleuve-france-loire/",
+        "date": ""
+      }
+    },
+    {
+      "id": "redige:nature:0140",
+      "theme": "nature",
+      "periode": null,
+      "question": "Combien de pattes a le mille-pattes australien détenteur du record du monde ?",
+      "unite": "pattes",
+      "reponse": 1306,
+      "min": 930,
+      "max": 93000,
+      "anecdote": "Avant lui, le record était de 750 pattes, chez Illacme plenipes, un mille-pattes californien.",
+      "source": {
+        "nom": "Guinness World Records – Most legs on an animal",
+        "url": "https://www.guinnessworldrecords.com/world-records/76269-most-legs",
+        "date": "2021"
+      }
+    },
+    {
+      "id": "redige:nature:0142",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quel âge avait Mathusalem, pin de Californie, en 2024 selon le Guinness des records ?",
+      "unite": "ans",
+      "reponse": 4856,
+      "min": 920,
+      "max": 92000,
+      "anecdote": "Il avait déjà germé vers 2832 av. J.-C., avant la construction des pyramides de Gizeh, et son emplacement exact est tenu secret.",
+      "source": {
+        "nom": "Guinness World Records – Oldest living tree species",
+        "url": "https://www.guinnessworldrecords.com/world-records/oldest-living-individual-tree-",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "manuel:0006",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quelle est l'altitude du mont Blanc selon la mesure de 2026 ?",
+      "unite": "mètres",
+      "reponse": 4807.47,
+      "min": 260,
+      "max": 26000,
+      "anecdote": "Il a « grandi » de 1,88 m depuis 2023 : c'est sa calotte de neige et de glace qui varie, le sommet rocheux est vers 4 792 m.",
+      "source": {
+        "nom": "Euronews, mesure du 14 octobre 2026",
+        "url": "https://fr.euronews.com/2026/10/14/le-mont-blanc-gagne-pres-de-deux-metres-et-culmine-desormais-a-4-80747-metres",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:nature:0139",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quelle température record, en °C, a été mesurée à Vérargues (Hérault) le 28 juin 2019 ?",
+      "unite": "°C",
+      "reponse": 46,
+      "min": 1.2,
+      "max": 120,
+      "anecdote": "Ce jour-là, Vérargues a dépassé de 1,9 °C l'ancien record français de 44,1 °C, mesuré à Conqueyrac (Gard) en août 2003.",
+      "source": {
+        "nom": "Météo-France – Bilan climatique juin 2019",
+        "url": "https://donneespubliques.meteofrance.fr/donnees_libres/bulletins/BCMR/BCMR_11_201906.pdf",
+        "date": "2019"
+      }
+    }
+  ]
+}

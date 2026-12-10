@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-20",
+  "numero": 11,
+  "theme": "melange",
+  "theme_libelle": "Mélange",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:sport:0047",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de buts Just Fontaine a-t-il marqués lors de la seule Coupe du monde 1958 ?",
+      "unite": "buts",
+      "reponse": 13,
+      "min": 9.2,
+      "max": 920,
+      "anecdote": "Il a marqué ces 13 buts en seulement six matchs, et ce record tient toujours après le Mondial 2026, où Mbappé en a mis 10.",
+      "source": {
+        "nom": "FIFA",
+        "url": "https://inside.fifa.com/news/fontaine-s-record-13-goal-haul-2837513",
+        "date": "1958"
+      }
+    },
+    {
+      "id": "redige:nature:0144",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quelle est la durée record, en minutes, d'une plongée de manchot empereur (Guinness) ?",
+      "unite": "minutes",
+      "reponse": 32.2,
+      "min": 11,
+      "max": 1100,
+      "anecdote": "L'ancien record, 27,6 minutes, revenait déjà à un manchot empereur ; ses plongées durent en moyenne moins de 5 minutes.",
+      "source": {
+        "nom": "Guinness World Records – Longest dive underwater by a bird (duration)",
+        "url": "https://www.guinnessworldrecords.com/world-records/523667-longest-dive-underwater-by-a-bird-duration",
+        "date": "2018"
+      }
+    },
+    {
+      "id": "redige:animaux:0120",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Selon le Guinness World Records, à quelle vitesse maximale l'autruche peut-elle courir, en km/h ?",
+      "unite": "km/h",
+      "reponse": 72,
+      "min": 1,
+      "max": 100,
+      "anecdote": "Elle ne vole pas, mais elle court bien plus vite que la vitesse maximale autorisée en ville (50 km/h).",
+      "source": {
+        "nom": "Guinness World Records – Fastest flightless bird on land",
+        "url": "https://www.guinnessworldrecords.com/world-records/70931-fastest-bird-flightless-on-land",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0114",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de litres contenait la plus grande bouteille de vin du monde, record Guinness 2014 en Suisse ?",
+      "unite": "litres",
+      "reponse": 3094,
+      "min": 610,
+      "max": 61000,
+      "anecdote": "Haute de 4,17 m, elle équivaut à environ 4 125 bouteilles de vin classiques de 75 cl.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/largest-bottle-of-wine",
+        "date": "2014"
+      }
+    },
+    {
+      "id": "redige:france:0096",
+      "theme": "france",
+      "periode": null,
+      "question": "Environ combien de visiteurs par an la dune du Pilat, plus haute dune d'Europe, accueille-t-elle ?",
+      "unite": "visiteurs par an",
+      "reponse": 2000000,
+      "min": 55000,
+      "max": 5500000,
+      "anecdote": "La dune migre lentement vers l'est, vers la forêt, et sa hauteur varie d'une année à l'autre.",
+      "source": {
+        "nom": "Syndicat mixte de la Grande Dune du Pilat – dossier de presse",
+        "url": "https://ladunedupilat.com/wp-content/uploads/2023/06/DP-DuneDuPilat-web-2.pdf",
+        "date": "2023"
+      }
+    }
+  ]
+}

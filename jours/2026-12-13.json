@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-13",
+  "numero": 4,
+  "theme": "melange",
+  "theme_libelle": "Mélange",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:gastronomie:0113",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de sandwichs jambon-beurre ont été vendus en France en 2016 (en millions) ?",
+      "unite": "millions de sandwichs",
+      "reponse": 1199,
+      "min": 17,
+      "max": 1700,
+      "anecdote": "Cela représente environ 3,3 millions de jambons-beurre vendus chaque jour en France.",
+      "source": {
+        "nom": "LSA, d'après Gira Conseil",
+        "url": "https://www.lsa-conso.fr/decouvrez-tous-les-chiffres-du-sandwich-le-plus-vendu-en-france-le-jambon-beurre-infographie,203299",
+        "date": "2016"
+      }
+    },
+    {
+      "id": "redige:animaux:0043",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Jusqu'à combien d'heures par jour un koala peut-il dormir ?",
+      "unite": "heures",
+      "reponse": 22,
+      "min": 8.1,
+      "max": 810,
+      "anecdote": "Les feuilles d'eucalyptus sont pauvres en nutriments et longues à digérer : le koala dort pour économiser son énergie.",
+      "source": {
+        "nom": "Futura Sciences – Quel animal dort le plus ?",
+        "url": "https://www.futura-sciences.com/planete/questions-reponses/animaux-animal-dort-plus-celui-dort-moins-7583/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0088",
+      "theme": "france",
+      "periode": null,
+      "question": "En combien de jours Charlie Dalin a-t-il gagné le Vendée Globe 2024-2025, record de l'épreuve ?",
+      "unite": "jours",
+      "reponse": 64.8,
+      "min": 3.5,
+      "max": 350,
+      "anecdote": "Il a battu de plus de 9 jours le précédent record d'Armel Le Cléac'h, établi lors de l'édition 2016-2017.",
+      "source": {
+        "nom": "Vendée Globe (site officiel) / World Sailing – Charlie Dalin wins the 2024 Vendée Globe",
+        "url": "https://www.sailing.org/2025/01/14/charlie-dalin-wins-the-2024-vendee-globe/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "manuel:0008",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de vaches y avait-il en France en 2025 ?",
+      "unite": "vaches",
+      "reponse": 6400000,
+      "min": 1200000,
+      "max": 120000000,
+      "anecdote": "Il y en avait 7,5 millions dix ans plus tôt.",
+      "source": {
+        "nom": "Agreste, via Pleinchamp",
+        "url": "https://www.pleinchamp.com/actualite/sur-fond-de-decapitalisation-les-elevages-specialises-en-bovins-toujours-plus-specialises",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:insolite:0183",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Quel est le diamètre, en centimètres, de la plus grosse bulle de chewing-gum soufflée (record Guinness) ?",
+      "unite": "centimètres",
+      "reponse": 50.8,
+      "min": 1.4,
+      "max": 140,
+      "anecdote": "Chad Fell a soufflé cette bulle en 2004 sans les mains, avec trois chewing-gums Dubble Bubble. Elle faisait plus du double d'un ballon de basket.",
+      "source": {
+        "nom": "Guinness World Records – Largest bubblegum bubble blown",
+        "url": "https://www.guinnessworldrecords.com/world-records/largest-bubblegum-bubble-blown",
+        "date": "2004"
+      }
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-14",
+  "numero": 5,
+  "theme": "sport",
+  "theme_libelle": "Sport",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:sport:0056",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de virages numérotés compte la montée de l'Alpe d'Huez, étape mythique du Tour de France ?",
+      "unite": "virages",
+      "reponse": 21,
+      "min": 4,
+      "max": 400,
+      "anecdote": "Les virages sont numérotés à rebours, du 21 au 1, et chaque panneau rappelle le nom d'un vainqueur d'étape du Tour.",
+      "source": {
+        "nom": "Alpe d'Huez Tourisme",
+        "url": "https://www.alpedhuez.com/en/activities/summer-activities/bike/the-21-bends/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:sport:0048",
+      "theme": "sport",
+      "periode": null,
+      "question": "Quelle distance, en km, l'Audi victorieuse des 24 Heures du Mans 2010 a-t-elle parcourue ?",
+      "unite": "km",
+      "reponse": 5410.7,
+      "min": 3600,
+      "max": 360000,
+      "anecdote": "Cette Audi a battu de 75 km le record de 1971 (Porsche 917K, 5335 km), en roulant à plus de 225 km/h de moyenne.",
+      "source": {
+        "nom": "Audi MediaCenter",
+        "url": "https://www.audi-mediacenter.com/en/press-releases/flashback-le-mans-2010-and-the-distance-record-3550",
+        "date": "2010"
+      }
+    },
+    {
+      "id": "redige:sport:0051",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de licences la Fédération française de pétanque a-t-elle délivrées en 2025 ?",
+      "unite": "licences",
+      "reponse": 312100,
+      "min": 110000,
+      "max": 11000000,
+      "anecdote": "La pétanque comptait environ 226 000 licenciés en 2021 : la fédération a gagné près de 86 000 licences en quatre ans.",
+      "source": {
+        "nom": "Insee, Licences sportives et autres titres de participation par fédération agréée (données annuelles 2025)",
+        "url": "https://www.insee.fr/fr/statistiques/2408252",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:sport:0054",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de vélos neufs ont été vendus en France en 2024 ?",
+      "unite": "vélos",
+      "reponse": 1956700,
+      "min": 28000,
+      "max": 2800000,
+      "anecdote": "Cela fait environ un vélo neuf pour 35 habitants en un an, et les ventes ont reculé de 12 % en volume par rapport à 2023.",
+      "source": {
+        "nom": "Union Sport & Cycle – Observatoire du Cycle 2024",
+        "url": "https://www.transitionvelo.com/velo-et-societe/le-marche-du-velo-en-france-encore-en-recul-en-2024-dapres-lobservatoire-du-cycle/",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sport:0055",
+      "theme": "sport",
+      "periode": null,
+      "question": "Quelle distance totale, en km, le tout premier Tour de France de 1903 faisait-il parcourir ?",
+      "unite": "km",
+      "reponse": 2428,
+      "min": 67,
+      "max": 6700,
+      "anecdote": "Six étapes seulement, mais de plus de 400 km pour la plupart : les coureurs roulaient une partie de la nuit.",
+      "source": {
+        "nom": "Wikipédia, Tour de France 1903 (confirmé par Larousse)",
+        "url": "https://fr.wikipedia.org/wiki/Tour_de_France_1903",
+        "date": "1903"
+      }
+    }
+  ]
+}
