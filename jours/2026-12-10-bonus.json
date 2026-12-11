@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-10",
+  "numero": 1,
+  "theme": "monde",
+  "theme_libelle": "Le monde",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:monde:0254",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien de pays sont membres de l'Organisation des Nations unies (ONU) en 2026 ?",
+      "unite": "pays",
+      "reponse": 193,
+      "min": 36,
+      "max": 3600,
+      "anecdote": "Le Soudan du Sud, devenu membre en juillet 2011, est le plus récent des 193 États membres, après le Monténégro en 2006.",
+      "source": {
+        "nom": "ONU – Nouvelles de l'ONU (UN News)",
+        "url": "https://news.un.org/en/node/381552",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "pays_population:Q142",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien d'habitants en France (Mayotte incluse) au 1er janvier 2025 ?",
+      "unite": "habitants",
+      "reponse": 68606000,
+      "min": 2000000,
+      "max": 200000000,
+      "anecdote": "",
+      "source": {
+        "nom": "Insee – Bilan démographique 2025",
+        "url": "https://www.insee.fr/fr/statistiques/8612506",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:monde:0163",
+      "theme": "monde",
+      "periode": null,
+      "question": "Quelle est la longueur de la ligne du Transsibérien entre Moscou et Vladivostok ?",
+      "unite": "kilomètres",
+      "reponse": 9288,
+      "min": 490,
+      "max": 49000,
+      "anecdote": "Le trajet dure environ six jours, et Vladivostok a sept heures d'avance sur Moscou.",
+      "source": {
+        "nom": "Wikipédia, Transsibérien",
+        "url": "https://fr.wikipedia.org/wiki/Transsibérien",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "pays_superficie:Q43",
+      "theme": "monde",
+      "periode": null,
+      "question": "Quelle est la superficie totale de la Turquie, lacs compris, en km² ?",
+      "unite": "km²",
+      "reponse": 783562,
+      "min": 530000,
+      "max": 53000000,
+      "anecdote": "La Turquie est environ 1,4 fois plus étendue que la France métropolitaine (environ 551 700 km²).",
+      "source": {
+        "nom": "CIA World Factbook – Türkiye",
+        "url": "https://www.cia.gov/the-world-factbook/countries/turkey-turkiye/",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "pays_population:Q30",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien d'habitants aux États-Unis au 1er juillet 2024 (estimation officielle) ?",
+      "unite": "habitants",
+      "reponse": 340110988,
+      "min": 4900000,
+      "max": 490000000,
+      "anecdote": "Entre 2023 et 2024, la population américaine a augmenté d'environ 1 %, soit plus de 3 millions de personnes en un an.",
+      "source": {
+        "nom": "U.S. Census Bureau, Vintage 2024 Population Estimates",
+        "url": "https://www.census.gov/library/stories/2024/12/population-estimates.html",
+        "date": "2024"
+      }
+    }
+  ]
+}

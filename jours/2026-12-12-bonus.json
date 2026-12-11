@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-12",
+  "numero": 3,
+  "theme": "insolite",
+  "theme_libelle": "Insolite",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:insolite:0224",
+      "theme": "insolite",
+      "periode": null,
+      "question": "En 2023, combien de litres d'eau du robinet un Français consommait-il chez lui par jour, en moyenne ?",
+      "unite": "litres par jour",
+      "reponse": 145,
+      "min": 51,
+      "max": 5100,
+      "anecdote": "La consommation domestique a atteint un pic d'environ 165 litres par jour en 2004, puis elle a baissé d'environ 1 % par an.",
+      "source": {
+        "nom": "OFB / Observatoire des services publics d'eau et d'assainissement (SISPEA), données 2023",
+        "url": "https://www.ofb.gouv.fr/sites/default/files/Fichiers/Presse/CP_SISPEA_2025_VF.pdf",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:insolite:0226",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Combien de minutes par jour les Français ont-ils passées devant des vidéos en 2025, tous écrans confondus ?",
+      "unite": "minutes par jour",
+      "reponse": 254,
+      "min": 170,
+      "max": 17000,
+      "anecdote": "À 4 h 14 par jour, cela fait environ 1 545 heures par an, soit plus de 64 jours entiers devant des vidéos.",
+      "source": {
+        "nom": "Médiamétrie – L'Année TV/Vidéo 2025 (via CB News)",
+        "url": "https://www.cbnews.fr/etudes/tv-svod-bvod-comment-les-francais-consomment-video-2025",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:insolite:0223",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Combien d'œufs un Français a-t-il consommés en moyenne en 2024 (œufs coquille et ovoproduits) ?",
+      "unite": "œufs par habitant",
+      "reponse": 226,
+      "min": 6.3,
+      "max": 630,
+      "anecdote": "Cela fait environ 4 œufs par semaine, dont plus d'un tiers consommé sous forme d'ovoproduits (pâtisseries, plats préparés).",
+      "source": {
+        "nom": "Ministère de l'Agriculture – La production d'œufs française (infographie, févr. 2026)",
+        "url": "https://agriculture.gouv.fr/la-production-doeufs-francaise",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:insolite:0225",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Combien mesure une figurine Playmobil classique, de la tête aux pieds, en centimètres ?",
+      "unite": "centimètres",
+      "reponse": 7.5,
+      "min": 0.39,
+      "max": 39,
+      "anecdote": "Hans Beck a conçu cette figurine au 1:24 pour qu'elle tienne dans la main d'un enfant, avec une grosse tête et sans nez.",
+      "source": {
+        "nom": "Wikipedia – Playmobil (recoupé avec le Deutsches Historisches Museum)",
+        "url": "https://en.wikipedia.org/wiki/Playmobil",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:insolite:0228",
+      "theme": "insolite",
+      "periode": null,
+      "question": "Combien de personnes ont fait des « mountain climbers » ensemble en Alsace (record Guinness) ?",
+      "unite": "personnes",
+      "reponse": 293,
+      "min": 58,
+      "max": 5800,
+      "anecdote": "Le record a été battu au Col Amic, dans les Vosges, pendant une minute, le jour d'une étape de montagne du Tour de France.",
+      "source": {
+        "nom": "Guinness World Records – Masses of fitness-lovers gather to do mountain climbers on an actual mountain in France",
+        "url": "https://www.guinnessworldrecords.com/news/commercial/2026/8/masses-of-fitness-lovers-gather-to-do-mountain-climbers-on-an-actual-mountain-in-france",
+        "date": "2026"
+      }
+    }
+  ]
+}

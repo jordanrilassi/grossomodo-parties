@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-11",
+  "numero": 2,
+  "theme": "quotidien",
+  "theme_libelle": "Vie quotidienne",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:quotidien:0215",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de minutes dort en moyenne un adulte de 18 à 79 ans sur 24 h, siestes incluses (2024) ?",
+      "unite": "minutes",
+      "reponse": 452,
+      "min": 12,
+      "max": 1200,
+      "anecdote": "Les 50-59 ans dorment le moins, avec 7 h 16 par 24 h en moyenne.",
+      "source": {
+        "nom": "Santé publique France, Baromètre 2024 : sommeil, temps moyen sur 24 heures et plainte d'insomnie",
+        "url": "https://www.santepubliquefrance.fr/sommeil/donnees",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:quotidien:0214",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de kg de nourriture comestible gaspille-t-on par habitant et par an en France (2023) ?",
+      "unite": "kg par habitant (toute la chaîne)",
+      "reponse": 55,
+      "min": 0.77,
+      "max": 77,
+      "anecdote": "Cela représente 3,8 millions de tonnes par an, soit près de 40 % des 142 kg de déchets alimentaires par habitant.",
+      "source": {
+        "nom": "SDES, Déchets alimentaires en France et dans l'Union européenne en 2023",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/dechets-alimentaires-en-france-et-dans-lunion-europeenne-en-2023",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "manuel:0002",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de bébés sont nés en France en 2025 ?",
+      "unite": "naissances",
+      "reponse": 643905,
+      "min": 230000,
+      "max": 23000000,
+      "anecdote": "En 2025, pour la première fois depuis 1945, la France a compté plus de décès que de naissances.",
+      "source": {
+        "nom": "Insee Focus n° 383",
+        "url": "https://www.insee.fr/fr/statistiques/9017867",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0213",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de voitures particulières circulaient en France au 1er janvier 2026, en millions ?",
+      "unite": "millions de voitures",
+      "reponse": 40,
+      "min": 2.1,
+      "max": 210,
+      "anecdote": "Le parc a en moyenne 11,8 ans, et les voitures envoyées à la casse en 2025 avaient en moyenne 20 ans.",
+      "source": {
+        "nom": "SDES, ministère de la Transition écologique",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "manuel:0004",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien d'habitants compte la ville de Nantes (population municipale) ?",
+      "unite": "habitants",
+      "reponse": 327734,
+      "min": 60000,
+      "max": 6000000,
+      "anecdote": "Environ 5 000 habitants au km².",
+      "source": {
+        "nom": "Banatic / Insee, population en vigueur au 1er janvier 2026",
+        "url": "https://www.banatic.interieur.gouv.fr/commune/44109-Nantes",
+        "date": "2026"
+      }
+    }
+  ]
+}
