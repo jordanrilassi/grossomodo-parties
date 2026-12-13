@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-14",
+  "numero": 5,
+  "theme": "gastronomie",
+  "theme_libelle": "Gastronomie",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:gastronomie:0005",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Quelle longueur, en mètres, avait la galette des rois record d'Aurillac en janvier 2024 ?",
+      "unite": "mètres",
+      "reponse": 57.6,
+      "min": 1.6,
+      "max": 160,
+      "anecdote": "Cinq boulangers y ont glissé 570 fèves et 200 kg de frangipane. L'ancien record était de 50,35 m.",
+      "source": {
+        "nom": "Demotivateur – Record de la plus grande galette des rois",
+        "url": "https://www.demotivateur.fr/food/200-kilos-de-frangipane-et-570-feves-le-record-de-la-plus-grande-galette-des-rois-vient-d-etre-battu-37572",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0002",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de restaurants trois étoiles compte le Guide Michelin France & Monaco 2026 ?",
+      "unite": "restaurants",
+      "reponse": 31,
+      "min": 0.46,
+      "max": 46,
+      "anecdote": "En 2026, un seul nouveau trois-étoiles est entré au club : Les Morainières, à Jongieux, en Savoie.",
+      "source": {
+        "nom": "Michelin – Nouvelle sélection Guide MICHELIN France & Monaco 2026",
+        "url": "https://www.michelin.com/publications/produits-et-services/nouvelle-selection-guide-michelin-france-monaco-2026",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0116",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien pesait, en kilos, le plus gros plat de macaronis au fromage du monde (Guinness, 2022) ?",
+      "unite": "kg",
+      "reponse": 2151,
+      "min": 1600,
+      "max": 160000,
+      "anecdote": "Cuit en 3 h 26 dans l'Utah, ce plat a presque doublé l'ancien record de 2010 (1 120 kg).",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/largest-macaroni-and-cheese",
+        "date": "2022"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0112",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de litres de vin la France consommait-elle par habitant (15 ans et plus) en 2024, selon FranceAgriMer ?",
+      "unite": "litres par habitant et par an",
+      "reponse": 41.5,
+      "min": 14,
+      "max": 1400,
+      "anecdote": "41,5 litres, c'est environ 55 bouteilles de 75 cl par an pour chaque habitant de 15 ans et plus.",
+      "source": {
+        "nom": "FranceAgriMer, fiche filière vin 2026",
+        "url": "https://www.franceagrimer.fr/sites/default/files/2026-02/08_FICHE_FILIERE_VIN_2026.pdf",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0108",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de variétés de fromages ont été posées sur la pizza record Guinness de deux chefs français en 2023 ?",
+      "unite": "fromages",
+      "reponse": 1001,
+      "min": 54,
+      "max": 5400,
+      "anecdote": "Chaque fromage était un cube de 2 g, et 940 sur 1 001 étaient français. Le précédent record, en 2021, était de 834.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/news/2023/12/frenchmen-make-pizza-with-1-001-types-of-cheese-to-break-record-762777",
+        "date": "2023"
+      }
+    }
+  ]
+}

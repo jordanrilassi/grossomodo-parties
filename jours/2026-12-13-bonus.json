@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-13",
+  "numero": 4,
+  "theme": "nature",
+  "theme_libelle": "Nature",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:nature:0138",
+      "theme": "nature",
+      "periode": null,
+      "question": "Combien d'éclairs (nuages et sol) se produisent par seconde sur Terre, en moyenne annuelle ?",
+      "unite": "éclairs par seconde",
+      "reponse": 44,
+      "min": 1.2,
+      "max": 120,
+      "anecdote": "On estimait 100 éclairs par seconde depuis 1925 ; les satellites de la NASA ont corrigé : environ 44.",
+      "source": {
+        "nom": "NASA SVS – Lightning Climatology (OTD/LIS)",
+        "url": "https://svs.gsfc.nasa.gov/hyperwall/index/data/events/2012/2012-ams/lightning.txt.html",
+        "date": "2012"
+      }
+    },
+    {
+      "id": "redige:nature:0247",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quelle est la hauteur d'Hyperion, séquoia de Californie et plus grand arbre vivant, en 2019 ?",
+      "unite": "mètres",
+      "reponse": 116.07,
+      "min": 41,
+      "max": 4100,
+      "anecdote": "Hyperion dépasse la statue de la Liberté, piédestal compris (93 m) ; son emplacement exact est gardé secret pour le protéger.",
+      "source": {
+        "nom": "Guinness World Records – Tallest tree living",
+        "url": "https://www.guinnessworldrecords.com/world-records/tallest-tree-living",
+        "date": "2019"
+      }
+    },
+    {
+      "id": "redige:nature:0252",
+      "theme": "nature",
+      "periode": null,
+      "question": "Combien pesait, en kilos, le plus lourd grêlon jamais mesuré, tombé au Bangladesh en 1986 ?",
+      "unite": "kilos",
+      "reponse": 1.02,
+      "min": 0.052,
+      "max": 5.2,
+      "anecdote": "Ce grêlon pesait plus qu'un paquet de sucre d'un kilo : il est tombé dans le district de Gopalganj.",
+      "source": {
+        "nom": "Guinness World Records – Heaviest hailstone (d'après l'OMM)",
+        "url": "https://www.guinnessworldrecords.com/world-records/heaviest-hailstones",
+        "date": "1986"
+      }
+    },
+    {
+      "id": "redige:nature:0248",
+      "theme": "nature",
+      "periode": null,
+      "question": "Combien pèse, en kilos, la plus grosse citrouille du monde (record Guinness, octobre 2026) ?",
+      "unite": "kilos",
+      "reponse": 1431.5,
+      "min": 20,
+      "max": 2000,
+      "anecdote": "Elle a battu d'environ 136 kg le record du Britannique Ian Paton (1 295,8 kg), établi une semaine plus tôt.",
+      "source": {
+        "nom": "Guinness World Records – Heaviest pumpkin",
+        "url": "https://www.guinnessworldrecords.com/world-records/heaviest-pumpkin",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:nature:0143",
+      "theme": "nature",
+      "periode": null,
+      "question": "Quelle est la hauteur de la plus grande vague surfée selon le Guinness (Nazaré, 2020), en mètres ?",
+      "unite": "mètres",
+      "reponse": 26.21,
+      "min": 17,
+      "max": 1700,
+      "anecdote": "Cette vague, surfée par l'Allemand Sebastian Steudtner, dépasse la hauteur d'un immeuble d'environ huit étages.",
+      "source": {
+        "nom": "Guinness World Records – Largest wave surfed (unlimited)",
+        "url": "https://www.guinnessworldrecords.com/news/2022/5/sebastian-steudtner-surfs-giant-wave-and-smashes-world-record-705874",
+        "date": "2022"
+      }
+    }
+  ]
+}
