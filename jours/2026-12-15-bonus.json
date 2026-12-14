@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-15",
+  "numero": 6,
+  "theme": "sciences",
+  "theme_libelle": "Sciences",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:sciences:0059",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle vitesse maximale, en km/h, Felix Baumgartner a-t-il atteinte en chute libre en 2012 ?",
+      "unite": "km/h",
+      "reponse": 1357.6,
+      "min": 960,
+      "max": 96000,
+      "anecdote": "Sauté à près de 39 km d'altitude, il est devenu le premier humain à franchir le mur du son en chute libre.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/107936-fastest-speed-in-freefall",
+        "date": "2012"
+      }
+    },
+    {
+      "id": "redige:sciences:0190",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Pendant combien d'années Charles Osborne a-t-il eu le hoquet sans s'arrêter ?",
+      "unite": "années",
+      "reponse": 68,
+      "min": 1.9,
+      "max": 190,
+      "anecdote": "Il a commencé à avoir le hoquet en 1922 en voulant peser un cochon. Il a cessé en 1990, un an avant sa mort.",
+      "source": {
+        "nom": "Guinness World Records – Longest attack of hiccups",
+        "url": "https://guinnessworldrecords.com/world-records/67619-longest-attack-of-hiccups",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:sciences:0189",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle taille, en centimètres, mesurait Chandra Dangi, le plus petit homme de l'histoire (Guinness) ?",
+      "unite": "cm",
+      "reponse": 54.6,
+      "min": 10,
+      "max": 1000,
+      "anecdote": "Mesuré en 2012 au Népal, il dépassait à peine la moitié d'un mètre.",
+      "source": {
+        "nom": "Guinness World Records – Shortest man ever",
+        "url": "https://www.guinnessworldrecords.com/world-records/67521-shortest-man-ever",
+        "date": "2012"
+      }
+    },
+    {
+      "id": "redige:sciences:0064",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Combien pesait, en tonnes, la plus lourde baleine bleue enregistrée par Guinness ?",
+      "unite": "tonnes",
+      "reponse": 190,
+      "min": 2.8,
+      "max": 280,
+      "anecdote": "Cette femelle, pêchée en 1947 dans l'océan Austral, pesait autant qu'une trentaine d'éléphants d'Afrique.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/115537-largest-animal",
+        "date": "1947"
+      }
+    },
+    {
+      "id": "redige:sciences:0188",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle longueur, en cm, mesure la plus longue langue masculine du monde selon le Guinness (Nick Stoeberl) ?",
+      "unite": "cm",
+      "reponse": 10.1,
+      "min": 0.54,
+      "max": 54,
+      "anecdote": "Nick Stoeberl, artiste américain, se sert de sa langue comme d'un pinceau pour peindre des tableaux.",
+      "source": {
+        "nom": "Guinness World Records – Longest tongue (male)",
+        "url": "https://guinnessworldrecords.com/world-records/longest-tongue",
+        "date": "2012"
+      }
+    }
+  ]
+}

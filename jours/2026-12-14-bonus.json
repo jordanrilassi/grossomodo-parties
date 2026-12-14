@@ -7,19 +7,19 @@
   "bonus": true,
   "questions": [
     {
-      "id": "redige:gastronomie:0005",
+      "id": "redige:gastronomie:0285",
       "theme": "gastronomie",
       "periode": null,
-      "question": "Quelle longueur, en mètres, avait la galette des rois record d'Aurillac en janvier 2024 ?",
-      "unite": "mètres",
-      "reponse": 57.6,
-      "min": 1.6,
-      "max": 160,
-      "anecdote": "Cinq boulangers y ont glissé 570 fèves et 200 kg de frangipane. L'ancien record était de 50,35 m.",
+      "question": "Combien de grammes de sucre contient une canette de 33 cl de Coca-Cola classique ?",
+      "unite": "grammes",
+      "reponse": 35,
+      "min": 6.5,
+      "max": 650,
+      "anecdote": "Avec 10,6 g de sucres pour 100 ml, une canette de 33 cl en contient environ 35 g, soit à peu près 7 morceaux de sucre.",
       "source": {
-        "nom": "Demotivateur – Record de la plus grande galette des rois",
-        "url": "https://www.demotivateur.fr/food/200-kilos-de-frangipane-et-570-feves-le-record-de-la-plus-grande-galette-des-rois-vient-d-etre-battu-37572",
-        "date": "2024"
+        "nom": "Coca-Cola France (10,6 g/100 ml × 3,3)",
+        "url": "https://www.coca-cola.com/fr/fr/brands/coca-cola",
+        "date": "2026"
       }
     },
     {

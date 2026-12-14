@@ -55,19 +55,19 @@
       }
     },
     {
-      "id": "redige:nature:0248",
+      "id": "redige:nature:0249",
       "theme": "nature",
       "periode": null,
-      "question": "Combien pèse, en kilos, la plus grosse citrouille du monde (record Guinness, octobre 2026) ?",
-      "unite": "kilos",
-      "reponse": 1431.5,
-      "min": 20,
-      "max": 2000,
-      "anecdote": "Elle a battu d'environ 136 kg le record du Britannique Ian Paton (1 295,8 kg), établi une semaine plus tôt.",
+      "question": "Quelle durée de plongée record, en minutes, a été mesurée chez une baleine à bec de Cuvier ?",
+      "unite": "minutes",
+      "reponse": 222,
+      "min": 42,
+      "max": 4200,
+      "anecdote": "Soit 3 h 42 en apnée : assez pour regarder deux films de près de 2 heures sans que la baleine remonte respirer.",
       "source": {
-        "nom": "Guinness World Records – Heaviest pumpkin",
-        "url": "https://www.guinnessworldrecords.com/world-records/heaviest-pumpkin",
-        "date": "2026"
+        "nom": "Guinness World Records – Longest dive by a mammal",
+        "url": "https://www.guinnessworldrecords.com/world-records/341455-longest-dive-by-a-mammal",
+        "date": "2020"
       }
     },
     {
