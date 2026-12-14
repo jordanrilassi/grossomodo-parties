@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-16",
+  "numero": 7,
+  "theme": "france",
+  "theme_libelle": "La France",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:france:0232",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de spectateurs sont venus à Roland-Garros pendant les trois semaines du tournoi 2025 ?",
+      "unite": "spectateurs",
+      "reponse": 685000,
+      "min": 470000,
+      "max": 47000000,
+      "anecdote": "C'était un record de fréquentation pour le tournoi, aidé par l'Opening Week, la semaine d'ouverture avant le tableau principal.",
+      "source": {
+        "nom": "Roland-Garros – Conférence de presse d'Amélie Mauresmo, bilan 2025",
+        "url": "https://www.rolandgarros.com/fr-fr/article/amelie-mauresmo-conference-de-presse-tournoi-bilan-frequentation-finales-rafael-nadal",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0233",
+      "theme": "france",
+      "periode": null,
+      "question": "Quelle distance totale les coureurs du Tour de France 2026 ont-ils parcourue, de Barcelone à Paris ?",
+      "unite": "km",
+      "reponse": 3333,
+      "min": 50,
+      "max": 5000,
+      "anecdote": "Il y a un siècle, le Tour dépassait 5 700 km et certaines étapes faisaient plus de 400 km, soit presque le double d'aujourd'hui.",
+      "source": {
+        "nom": "BikeRadar (parcours officiel ASO du Tour de France 2026)",
+        "url": "https://www.bikeradar.com/news/how-long-is-the-tour-de-france",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:france:0231",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de millions de visiteurs le Puy du Fou, en Vendée, a-t-il accueillis en France en 2025 ?",
+      "unite": "millions de visiteurs",
+      "reponse": 3,
+      "min": 0.086,
+      "max": 8.6,
+      "anecdote": "Le Puy du Fou était à 2,3 millions de visiteurs en 2019 et à 2,8 millions en 2024.",
+      "source": {
+        "nom": "Parc Attraction Loisirs – Puy du Fou : record 2025 et nouveautés 2026",
+        "url": "https://www.parc-attraction-loisirs.fr/2025/10/31/nouveaute-puy-du-fou-2026-record-2025/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0078",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de visiteurs le musée du Louvre a-t-il accueillis en 2024 ?",
+      "unite": "visiteurs",
+      "reponse": 8700000,
+      "min": 3100000,
+      "max": 310000000,
+      "anecdote": "Malgré les JO, le Louvre a presque égalé 2023 (8,9 millions), mais juillet-août a perdu 14 % de visiteurs.",
+      "source": {
+        "nom": "Musée du Louvre – communiqué de presse",
+        "url": "https://presse.louvre.fr/8-7-million-visitors-to-the-louvre-in-2024",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0230",
+      "theme": "france",
+      "periode": null,
+      "question": "Quelle distance, en kilomètres, a parcourue la voiture victorieuse des 24 Heures du Mans 2010 ?",
+      "unite": "km",
+      "reponse": 5411,
+      "min": 290,
+      "max": 29000,
+      "anecdote": "L'Audi R15 a battu de 75 km le record de la Porsche 917, qui datait de 1971 (5 335 km).",
+      "source": {
+        "nom": "Audi MediaCenter – Flashback: Le Mans 2010 and the distance record",
+        "url": "https://www.audi-mediacenter.com/en/press-releases/flashback-le-mans-2010-and-the-distance-record-3550",
+        "date": "2010"
+      }
+    }
+  ]
+}

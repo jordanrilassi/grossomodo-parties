@@ -6,35 +6,35 @@
   "periode": null,
   "questions": [
     {
-      "id": "redige:quotidien:0005",
+      "id": "redige:quotidien:0299",
       "theme": "quotidien",
       "periode": null,
-      "question": "Combien de minutes de vidéo par jour chaque Français regarde-t-il en moyenne en 2025 ?",
-      "unite": "minutes par jour",
-      "reponse": 254,
-      "min": 3.5,
-      "max": 350,
-      "anecdote": "Soit 4 h 14 d'images par jour, dont 61 % devant la télévision en direct.",
+      "question": "Combien de livres un Français lit-il par an en moyenne, selon le baromètre CNL 2025 ?",
+      "unite": "livres",
+      "reponse": 18,
+      "min": 3.6,
+      "max": 360,
+      "anecdote": "En 2023, la moyenne était encore de 22 livres par an, dont 17 en papier contre 13 en 2025.",
       "source": {
-        "nom": "Médiamétrie, L'Année TV/Vidéo 2025",
-        "url": "https://www.mediametrie.fr/en/year-tvvideo-2025",
+        "nom": "Livres Hebdo – baromètre CNL/Ipsos 2025 « Les Français et la lecture »",
+        "url": "https://www.livreshebdo.fr/article/les-francais-lisent-de-moins-en-moins-selon-le-barometre-2025-les-francais-et-la-lecture",
         "date": "2025"
       }
     },
     {
-      "id": "redige:quotidien:0002",
+      "id": "redige:quotidien:0292",
       "theme": "quotidien",
       "periode": null,
-      "question": "Combien de litres d'eau potable un Français consomme-t-il en moyenne par jour à son domicile (2023) ?",
-      "unite": "litres par jour",
-      "reponse": 145,
-      "min": 7.8,
-      "max": 780,
-      "anecdote": "145 litres par jour, cela fait environ 53 m³ par an et par habitant, un peu moins qu'en 2022 (54 m³).",
+      "question": "En 2025, combien de kilomètres une voiture particulière parcourt-elle en moyenne en France sur l'année ?",
+      "unite": "km",
+      "reponse": 11600,
+      "min": 590,
+      "max": 59000,
+      "anecdote": "Cela fait environ 32 km par jour, et la moyenne reste 7,3 % sous son niveau de 2019.",
       "source": {
-        "nom": "Observatoire national des services d'eau et d'assainissement (SISPEA) / ADEME",
-        "url": "https://agirpourlatransition.ademe.fr/particuliers/conso/astuces-economiser-leau-a-maison-alleger-factures",
-        "date": "2023"
+        "nom": "SDES (ministère de la Transition écologique) – 40 millions de voitures en circulation au 1er janvier 2026",
+        "url": "https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026",
+        "date": "2025"
       }
     },
     {
@@ -54,19 +54,19 @@
       }
     },
     {
-      "id": "manuel:0001",
+      "id": "redige:quotidien:0294",
       "theme": "quotidien",
       "periode": null,
-      "question": "Combien de communes compte la France (métropole et DOM) au 1er janvier 2026 ?",
-      "unite": "communes",
-      "reponse": 34875,
-      "min": 6500,
-      "max": 650000,
-      "anecdote": "Le nombre n'a pas bougé depuis 2025 : la loi interdit de créer des communes nouvelles l'année qui précède les municipales.",
+      "question": "Quelle est la surface moyenne d'une résidence principale en France, en m², début 2024 ?",
+      "unite": "m²",
+      "reponse": 92.5,
+      "min": 2.4,
+      "max": 240,
+      "anecdote": "Chaque habitant dispose en moyenne de 52 m² de logement, contre 49 m² en 2013.",
       "source": {
-        "nom": "DGCL, périmètre des communes 2026",
-        "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/OFGL/2026/Annexes%206%20%C3%A0%208.pdf",
-        "date": "2026"
+        "nom": "Insee Première n° 2090 – Conditions de logement début 2024 (enquête Logement 2023-2024)",
+        "url": "https://www.insee.fr/fr/statistiques/8727513",
+        "date": "2024"
       }
     },
     {
