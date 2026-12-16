@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-18",
+  "numero": 9,
+  "theme": "sport",
+  "theme_libelle": "Sport",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:sport:0235",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de minutes a duré le match de tennis Isner–Mahut à Wimbledon en 2010, le plus long de l'histoire ?",
+      "unite": "minutes",
+      "reponse": 665,
+      "min": 9.5,
+      "max": 950,
+      "anecdote": "Joué sur trois jours, il a fini 70-68 au cinquième set : 183 jeux, soit 11 h 05 de tennis.",
+      "source": {
+        "nom": "Wimbledon.com – The longest match in history",
+        "url": "https://wimbledon.com/amp/en_GB/news/articles/2015-06-24/the_longest_match_in_history.html",
+        "date": "2010"
+      }
+    },
+    {
+      "id": "redige:sport:0050",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de médailles ont été fabriquées pour les Jeux olympiques et paralympiques de Paris 2024 ?",
+      "unite": "médailles",
+      "reponse": 5084,
+      "min": 280,
+      "max": 28000,
+      "anecdote": "Chaque médaille contient 18 grammes de fer puddlé issu de la tour Eiffel, récupéré lors d'une rénovation du monument.",
+      "source": {
+        "nom": "Ville de Paris",
+        "url": "https://www.paris.fr/pages/un-morceau-de-la-tour-eiffel-au-cou-des-futurs-champions-olympiques-26289",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sport:0239",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de licences la FFF a-t-elle enregistrées lors de la saison 2023-2024, un record ?",
+      "unite": "licences",
+      "reponse": 2384192,
+      "min": 450000,
+      "max": 45000000,
+      "anecdote": "Cela représente en moyenne une licence de football pour environ 29 habitants en France.",
+      "source": {
+        "nom": "FFF – Près de 2,4 millions de licences en 2023-2024",
+        "url": "https://www.fff.fr/article/12662-pres-de-2-4-millions-de-licences-en-2023-2024.html",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sport:0237",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de médailles d'or olympiques Michael Phelps a-t-il remportées en carrière ?",
+      "unite": "médailles d'or",
+      "reponse": 23,
+      "min": 17,
+      "max": 1700,
+      "anecdote": "Avec 28 médailles au total, dont 23 en or, Phelps détient le record absolu de médailles aux Jeux olympiques.",
+      "source": {
+        "nom": "Olympics.com – Michael Phelps",
+        "url": "https://olympics.com/en/athletes/michael-phelps-ii",
+        "date": "2016"
+      }
+    },
+    {
+      "id": "redige:sport:0238",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de médailles la France a-t-elle remportées aux Jeux olympiques de Paris 2024 ?",
+      "unite": "médailles",
+      "reponse": 64,
+      "min": 24,
+      "max": 2400,
+      "anecdote": "Avec 16 titres, 26 médailles d'argent et 22 de bronze, la France a réalisé son meilleur total olympique depuis 1900.",
+      "source": {
+        "nom": "Service-public.fr / Paris.fr (bilan officiel des médailles françaises, Paris 2024)",
+        "url": "https://www.service-public.gouv.fr/particuliers/actualites/A17626?lang=en",
+        "date": "2024"
+      }
+    }
+  ]
+}
