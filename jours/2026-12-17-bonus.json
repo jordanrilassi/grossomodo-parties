@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-17",
+  "numero": 8,
+  "theme": "voyage",
+  "theme_libelle": "Voyages",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:voyage:0274",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Environ combien de minutes Louis Blériot a-t-il mis pour traverser la Manche en avion en 1909 ?",
+      "unite": "minutes",
+      "reponse": 37,
+      "min": 26,
+      "max": 2600,
+      "anecdote": "Parti de Sangatte peu après 4 h 40, Blériot a rallié Douvres et remporté le prix de 1 000 livres du Daily Mail.",
+      "source": {
+        "nom": "Encyclopædia Universalis",
+        "url": "https://www.universalis.fr/encyclopedie/louis-bleriot/",
+        "date": "2009"
+      }
+    },
+    {
+      "id": "redige:voyage:0149",
+      "theme": "voyage",
+      "periode": null,
+      "question": "En combien de minutes le Concorde a-t-il relié New York à Londres lors de son vol record de 1996 ?",
+      "unite": "minutes",
+      "reponse": 173,
+      "min": 32,
+      "max": 3200,
+      "anecdote": "Moins de 3 heures pour 6 035 km, à plus de 2 000 km/h de moyenne : l'Atlantique en un temps de film.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/fastest-flight-across-the-atlantic-in-a-commercial-aircraft",
+        "date": "1996"
+      }
+    },
+    {
+      "id": "redige:voyage:0269",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Combien de passagers l'Airbus A380 peut-il transporter au maximum, selon sa certification ?",
+      "unite": "passagers",
+      "reponse": 853,
+      "min": 23,
+      "max": 2300,
+      "anecdote": "Ce maximum suppose une cabine tout-économique : en configuration à quatre classes, l'A380 compte environ 545 sièges.",
+      "source": {
+        "nom": "Airbus, A380 Facts and Figures",
+        "url": "https://www.airbus.com/sites/g/files/jlcbta136/files/2022-01/EN-Airbus-A380-Facts-and-Figures-January-2022.pdf",
+        "date": "2022"
+      }
+    },
+    {
+      "id": "redige:voyage:0151",
+      "theme": "voyage",
+      "periode": null,
+      "question": "En combien de jours Michael Zervos a-t-il visité tous les pays du monde (record Guinness) ?",
+      "unite": "jours",
+      "reponse": 499,
+      "min": 190,
+      "max": 19000,
+      "anecdote": "Parti de Detroit en janvier 2024, il a visité les 195 pays en 499 jours et battu l'ancien record de 554 jours.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/fastest-time-to-visit-all-sovereign-countries",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:voyage:0280",
+      "theme": "voyage",
+      "periode": null,
+      "question": "Combien de millions de passagers l'aéroport d'Atlanta a-t-il accueillis en 2025 ?",
+      "unite": "millions de passagers",
+      "reponse": 106.3,
+      "min": 5.6,
+      "max": 560,
+      "anecdote": "Cela fait environ 290 000 passagers par jour en moyenne, même si le trafic a un peu reculé par rapport à 2024 (108 millions).",
+      "source": {
+        "nom": "ACI World",
+        "url": "https://aci.aero/2026/04/14/worlds-busiest-airports-revealed-in-latest-global-rankings/",
+        "date": "2025"
+      }
+    }
+  ]
+}

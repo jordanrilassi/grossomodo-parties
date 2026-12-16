@@ -6,24 +6,24 @@
   "periode": null,
   "questions": [
     {
-      "id": "redige:culture:0002",
-      "theme": "culture",
+      "id": "redige:livres:0302",
+      "theme": "livres",
       "periode": null,
-      "question": "Combien d'exemplaires d'Astérix en Lusitanie ont été vendus en France en 2025 ?",
-      "unite": "exemplaires",
-      "reponse": 1650722,
-      "min": 580000,
-      "max": 58000000,
-      "anecdote": "Paru le 23 octobre 2025, ce 41e album a été tiré à 5 millions d'exemplaires et a dépassé le million de ventes en moins de trois semaines.",
+      "question": "Quel est le montant du chèque remis au lauréat du prix Goncourt, en euros ?",
+      "unite": "euros",
+      "reponse": 10,
+      "min": 0.28,
+      "max": 28,
+      "anecdote": "Le chèque est symbolique : le Goncourt rapporte surtout en ventes, avec en moyenne plus de 500 000 exemplaires vendus.",
       "source": {
-        "nom": "Livres Hebdo (NielsenIQ BookData - GfK)",
-        "url": "https://www.livreshebdo.fr/article/les-20-bandes-dessinees-et-mangas-les-plus-vendus-en-2025",
-        "date": "2025"
+        "nom": "Livres Hebdo – Prix Goncourt",
+        "url": "https://www.livreshebdo.fr/prix-litteraires/tous-les-prix/prix-goncourt",
+        "date": "2026"
       }
     },
     {
       "id": "redige:culture:0004",
-      "theme": "culture",
+      "theme": "tele",
       "periode": null,
       "question": "Combien d'épisodes de Plus belle la vie ont été diffusés sur France 3 entre 2004 et 2022 ?",
       "unite": "épisodes",
@@ -39,7 +39,7 @@
     },
     {
       "id": "redige:culture:0007",
-      "theme": "culture",
+      "theme": "langue",
       "periode": null,
       "question": "Combien de nouveaux mots, sens et expressions entrent dans le Petit Larousse illustré, édition 2026 ?",
       "unite": "nouvelles entrées",
@@ -55,7 +55,7 @@
     },
     {
       "id": "redige:culture:0006",
-      "theme": "culture",
+      "theme": "cinema",
       "periode": null,
       "question": "Combien de marches les stars gravissent-elles sur le tapis rouge du Festival de Cannes ?",
       "unite": "marches",
@@ -71,7 +71,7 @@
     },
     {
       "id": "redige:culture:0001",
-      "theme": "culture",
+      "theme": "cinema",
       "periode": null,
       "question": "Combien d'entrées Bienvenue chez les Ch'tis a-t-il réalisées en salles en France (total, sortie 2008) ?",
       "unite": "entrées",
