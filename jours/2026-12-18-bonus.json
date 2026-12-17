@@ -39,19 +39,19 @@
       }
     },
     {
-      "id": "redige:sport:0239",
+      "id": "redige:sport:0236",
       "theme": "sport",
       "periode": null,
-      "question": "Combien de licences la FFF a-t-elle enregistrées lors de la saison 2023-2024, un record ?",
-      "unite": "licences",
-      "reponse": 2384192,
-      "min": 450000,
-      "max": 45000000,
-      "anecdote": "Cela représente en moyenne une licence de football pour environ 29 habitants en France.",
+      "question": "À quelle vitesse (km/h) a été smashé un volant lors du record Guinness masculin de 2023 ?",
+      "unite": "km/h",
+      "reponse": 565,
+      "min": 15,
+      "max": 1500,
+      "anecdote": "Le smash de Satwiksairaj Rankireddy dépasse la vitesse de pointe d'une F1, mesuré dans l'usine Yonex de Soka.",
       "source": {
-        "nom": "FFF – Près de 2,4 millions de licences en 2023-2024",
-        "url": "https://www.fff.fr/article/12662-pres-de-2-4-millions-de-licences-en-2023-2024.html",
-        "date": "2024"
+        "nom": "Guinness World Records – Fastest badminton hit (male)",
+        "url": "https://www.guinnessworldrecords.com/world-records/92507-fastest-badminton-hit-male",
+        "date": "2023"
       }
     },
     {
