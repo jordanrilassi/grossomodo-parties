@@ -54,19 +54,19 @@
       }
     },
     {
-      "id": "redige:sciences:0060",
+      "id": "redige:sciences:0191",
       "theme": "sciences",
       "periode": null,
-      "question": "Quelle hauteur, en mètres, mesurait Hyperion, le plus grand arbre vivant du monde, en 2019 ?",
-      "unite": "mètres",
-      "reponse": 116.07,
-      "min": 41,
-      "max": 4100,
-      "anecdote": "Ce séquoia de Californie dépasse la statue de la Liberté (93 m, socle compris) et les tours de Notre-Dame (69 m).",
+      "question": "Combien de jours a duré la plus longue crise d'éternuements enregistrée par Guinness World Records ?",
+      "unite": "jours",
+      "reponse": 976,
+      "min": 340,
+      "max": 34000,
+      "anecdote": "Donna Griffiths, alors adolescente, a éternué pendant près de 2 ans et 8 mois, à partir de janvier 1981.",
       "source": {
-        "nom": "Guinness World Records",
-        "url": "https://www.guinnessworldrecords.com/world-records/tallest-tree-living",
-        "date": "2019"
+        "nom": "Guinness World Records – Longest sneezing fit",
+        "url": "https://www.guinnessworldrecords.com/world-records/67595-longest-sneezing-fit",
+        "date": "2023"
       }
     },
     {

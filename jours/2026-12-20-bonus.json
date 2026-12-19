@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-20",
+  "numero": 11,
+  "theme": "quotidien",
+  "theme_libelle": "Vie quotidienne",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:quotidien:0301",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de pharmacies d'officine la France entière (outre-mer inclus) compte-t-elle au 1er janvier 2025 ?",
+      "unite": "pharmacies",
+      "reponse": 20242,
+      "min": 7100,
+      "max": 710000,
+      "anecdote": "Le nombre d'officines a baissé de 260 en 2024 et d'environ 10 % en dix ans.",
+      "source": {
+        "nom": "Ordre national des pharmaciens – Démographie pharmaceutique au 1er janvier 2025",
+        "url": "https://www.ordre.pharmacien.fr/les-communications/focus-sur/la-revue/tous-pharmaciens-la-revue-n-28-juillet-2025/demographie-pharmaceutique-les-grandes-tendances-au-1er-janvier-2025",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0212",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de pièces d'habillement neuves (vêtements, chaussures, linge) chaque Français a-t-il achetées en 2024 ?",
+      "unite": "pièces",
+      "reponse": 42,
+      "min": 2.1,
+      "max": 210,
+      "anecdote": "Cela représente 3,5 milliards de pièces neuves vendues en France en 2024, dont 71 % d'entrée de gamme.",
+      "source": {
+        "nom": "Refashion – Baromètre de la consommation textile 2024 (via CB News)",
+        "url": "https://www.cbnews.fr/etudes/image-chaque-francais-achete-42-pieces-habillement-neuf-2024-image-93594",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:quotidien:0297",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien coûte en moyenne une baguette tradition en boulangerie, selon l'enquête UFC-Que Choisir de 2025 ?",
+      "unite": "euros",
+      "reponse": 1.25,
+      "min": 0.85,
+      "max": 85,
+      "anecdote": "En grande surface, la même baguette tradition revient en moyenne à 1,02 €, contre 1,25 € en boulangerie.",
+      "source": {
+        "nom": "UFC-Que Choisir – Prix de la baguette en baisse sensible dans les supermarchés",
+        "url": "https://www.quechoisir.org/actualite-prix-de-la-baguette-en-baisse-sensible-dans-les-supermarches-n168336/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0327",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de personnes de 100 ans ou plus vivaient en France début 2025 (estimation Insee) ?",
+      "unite": "personnes",
+      "reponse": 32000,
+      "min": 470,
+      "max": 47000,
+      "anecdote": "Plus de 8 centenaires sur 10 sont des femmes : environ 27 000 femmes pour 5 000 hommes.",
+      "source": {
+        "nom": "Insee – Ménages, couples et familles",
+        "url": "https://www.insee.fr/fr/statistiques/8612506",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0328",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de résidences secondaires et logements occasionnels en France début 2025 ?",
+      "unite": "logements",
+      "reponse": 3753000,
+      "min": 100000,
+      "max": 10000000,
+      "anecdote": "Cela représente environ un logement sur dix, alors qu'environ 3 millions de logements sont vacants.",
+      "source": {
+        "nom": "Insee – Parc de logements au 1er janvier 2025",
+        "url": "https://insee.fr/fr/statistiques/8640662",
+        "date": "2025"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-19",
+  "numero": 10,
+  "theme": "animaux",
+  "theme_libelle": "Animaux",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:animaux:0118",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quelle taille, en cm, mesurait au garrot Zeus, le plus grand chien jamais mesuré, en 2011 ?",
+      "unite": "cm",
+      "reponse": 111.8,
+      "min": 22,
+      "max": 2200,
+      "anecdote": "Ce dogue allemand du Michigan dépassait 1,10 m au garrot, bien plus haut qu'une table de cuisine (environ 75 cm).",
+      "source": {
+        "nom": "Guinness World Records – Tallest dog ever",
+        "url": "https://www.guinnessworldrecords.com/world-records/tallest-dog-ever",
+        "date": "2011"
+      }
+    },
+    {
+      "id": "redige:animaux:0244",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quelle est la vitesse record, en km/h, d'un cheval de course sur 402 m (Guinness, 2008) ?",
+      "unite": "km/h",
+      "reponse": 70.35,
+      "min": 49,
+      "max": 4900,
+      "anecdote": "La pouliche Winning Brew, âgée de 2 ans, a couvert un quart de mile en 20,57 secondes à Penn National, en Pennsylvanie.",
+      "source": {
+        "nom": "Guinness World Records – Fastest speed for a racehorse",
+        "url": "https://www.guinnessworldrecords.com/world-records/fastest-speed-for-a-race-horse",
+        "date": "2008"
+      }
+    },
+    {
+      "id": "redige:animaux:0243",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quel âge a atteint Tish, le poisson rouge le plus vieux jamais enregistré par Guinness ?",
+      "unite": "ans",
+      "reponse": 43,
+      "min": 0.63,
+      "max": 63,
+      "anecdote": "Tish avait été gagné à une fête foraine en 1956 par Peter, un garçon de 7 ans.",
+      "source": {
+        "nom": "Guinness World Records – Oldest goldfish ever",
+        "url": "https://www.guinnessworldrecords.com/world-records/70745-oldest-goldfish-ever",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:animaux:0364",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Quelle vitesse moyenne, en km/h, a atteint le pigeon vainqueur de la course la plus rapide (record Guinness, 1965) ?",
+      "unite": "km/h",
+      "reponse": 177,
+      "min": 4.7,
+      "max": 470,
+      "anecdote": "Poussés par un fort vent arrière, ces pigeons ont dépassé 177 km/h de moyenne, bien plus vite qu'une voiture sur autoroute.",
+      "source": {
+        "nom": "Guinness World Records – Fastest pigeon race",
+        "url": "https://www.guinnessworldrecords.com/world-records/63785-fastest-pigeon-race",
+        "date": "1965"
+      }
+    },
+    {
+      "id": "redige:animaux:0241",
+      "theme": "animaux",
+      "periode": null,
+      "question": "Combien de tigres sauvages le Global Tiger Forum estimait-il dans le monde en 2023 ?",
+      "unite": "tigres",
+      "reponse": 5574,
+      "min": 2000,
+      "max": 200000,
+      "anecdote": "Il y a environ un siècle, on estimait à près de 100 000 le nombre de tigres sauvages dans le monde.",
+      "source": {
+        "nom": "WWF – nouvelle estimation du Global Tiger Forum (5 574 tigres sauvages)",
+        "url": "https://www.worldwildlife.org/stories/new-tiger-population-estimate-of-5-574-wild-tigers-announced-by-global-tiger-forum",
+        "date": "2023"
+      }
+    }
+  ]
+}
