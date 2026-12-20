@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-21",
+  "numero": 12,
+  "theme": "sciences",
+  "theme_libelle": "Sciences",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:sciences:0187",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Combien de secondes a duré le tout premier vol à moteur des frères Wright, le 17 décembre 1903 ?",
+      "unite": "secondes",
+      "reponse": 12,
+      "min": 0.64,
+      "max": 64,
+      "anecdote": "Il a parcouru 120 pieds (37 m), soit à peu près la moitié de la longueur d'un Airbus A380 (73 m).",
+      "source": {
+        "nom": "National Park Service – The First Flight",
+        "url": "https://www.nps.gov/articles/firstflight.htm",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sciences:0195",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Quelle profondeur Herbert Nitsch a-t-il atteinte en apnée « no limit » en 2012, en mètres ?",
+      "unite": "mètres",
+      "reponse": 253,
+      "min": 180,
+      "max": 18000,
+      "anecdote": "C'est plus profond que la tour Montparnasse n'est haute (environ 210 m), atteint en une seule apnée.",
+      "source": {
+        "nom": "Guinness World Records – Deepest no-limit freedive (male)",
+        "url": "https://guinnessworldrecords.com/world-records/673884-deepest-no-limit-freedive-male",
+        "date": "2012"
+      }
+    },
+    {
+      "id": "redige:sciences:0193",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Combien de litres de sang un adulte a-t-il en moyenne dans le corps ?",
+      "unite": "litres",
+      "reponse": 5,
+      "min": 0.074,
+      "max": 7.4,
+      "anecdote": "Au repos, le cœur fait circuler l'équivalent de tout ce sang en environ une minute.",
+      "source": {
+        "nom": "Manuel MSD – Présentation du sang",
+        "url": "https://www.msdmanuals.com/fr/accueil/les-faits-en-bref-troubles-du-sang/biologie-du-sang/présentation-du-sang",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sciences:0345",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Selon le Guinness, quelle largeur, en cm, avait le plus grand flocon de neige, tombé au Montana en 1887 ?",
+      "unite": "cm",
+      "reponse": 38,
+      "min": 14,
+      "max": 1400,
+      "anecdote": "Un éleveur le disait plus grand qu'une bassine à lait ; des scientifiques pensent plutôt à un amas de cristaux collés.",
+      "source": {
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/73325-largest-snowflake",
+        "date": "1887"
+      }
+    },
+    {
+      "id": "redige:sciences:0196",
+      "theme": "sciences",
+      "periode": null,
+      "question": "Combien de minutes dure en moyenne un cycle de sommeil chez l'adulte ?",
+      "unite": "minutes",
+      "reponse": 90,
+      "min": 2.6,
+      "max": 260,
+      "anecdote": "Selon l'Inserm, une bonne nuit compte de 3 à 6 cycles complets, soit environ 5 cycles pour 8 heures de sommeil.",
+      "source": {
+        "nom": "Futura Sciences (d'après l'Inserm)",
+        "url": "https://www.futura-sciences.com/sante/actualites/sommeil-sommeil-methode-approuvee-scientifiques-lever-reposee-meme-peu-heures-sommeil-c7g3-127119/",
+        "date": "2025"
+      }
+    }
+  ]
+}

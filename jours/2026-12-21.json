@@ -6,19 +6,19 @@
   "periode": null,
   "questions": [
     {
-      "id": "manuel:0011",
+      "id": "musee_visiteurs:Q6373",
       "theme": "voyage",
       "periode": null,
-      "question": "À quelle vitesse le TGV a-t-il battu le record du monde sur rail, le 3 avril 2007 ?",
-      "unite": "km/h",
-      "reponse": 574.8,
-      "min": 410,
-      "max": 41000,
-      "anecdote": "Le précédent record, 515,3 km/h, datait de 1990 et appartenait déjà à un TGV.",
+      "question": "Combien de visiteurs le British Museum a-t-il accueillis en 2023 (année civile) ?",
+      "unite": "visiteurs",
+      "reponse": 5820000,
+      "min": 290000,
+      "max": 29000000,
+      "anecdote": "Avec plus de 5,8 millions de visites, le British Museum est devenu en 2023 l'attraction la plus visitée du Royaume-Uni.",
       "source": {
-        "nom": "Alstom, communiqué du 3 avril 2007",
-        "url": "https://www.alstom.com/fr/press-releases-news/2007/4/574-8-km-h-nouveau-record-du-monde-etabli-a-13h13-le-3-avril-2007-20070403",
-        "date": "2007"
+        "nom": "ALVA (Association of Leading Visitor Attractions) – fréquentation 2023",
+        "url": "https://www.theartnewspaper.com/2024/03/17/museum-visitor-numbers-recover-from-pandemic-related-falls",
+        "date": "2023"
       }
     },
     {
@@ -28,8 +28,8 @@
       "question": "Combien de km de pistes compte le domaine des 3 Vallées, le plus grand domaine skiable du monde ?",
       "unite": "kilomètres",
       "reponse": 600,
-      "min": 17,
-      "max": 1700,
+      "min": 220,
+      "max": 22000,
       "anecdote": "Les 3 Vallées doivent leur nom aux vallées de Saint-Bon, des Allues et des Belleville.",
       "source": {
         "nom": "Les 3 Vallées – dossier de presse, en chiffres",
@@ -44,8 +44,8 @@
       "question": "Combien de visiteurs internationaux la France a-t-elle accueillis en 2025, en millions ?",
       "unite": "millions de visiteurs",
       "reponse": 102,
-      "min": 20,
-      "max": 2000,
+      "min": 19,
+      "max": 1900,
       "anecdote": "Avec plus de 100 millions d'arrivées, la France accueille environ 1,5 fois plus de visiteurs internationaux que d'habitants.",
       "source": {
         "nom": "Atout France / info.gouv.fr, bilan touristique 2025",
@@ -60,8 +60,8 @@
       "question": "Combien d'heures a duré le record Guinness du tour du monde en vols réguliers (2024) ?",
       "unite": "heures",
       "reponse": 44.56,
-      "min": 8.8,
-      "max": 880,
+      "min": 0.67,
+      "max": 67,
       "anecdote": "Trois voyageurs partis de Hong Kong ont fait le tour de la Terre en vols réguliers en moins de deux jours, en novembre 2024.",
       "source": {
         "nom": "Guinness World Records",
@@ -76,8 +76,8 @@
       "question": "Quelle était la longueur, en km, du record de bouchon entre Lyon et Paris en 1980 ?",
       "unite": "kilomètres",
       "reponse": 176,
-      "min": 9.3,
-      "max": 930,
+      "min": 120,
+      "max": 12000,
       "anecdote": "Ce bouchon, dû à la neige et aux retours de vacances d'hiver, a duré le 16 février 1980 et reste un record Guinness.",
       "source": {
         "nom": "Guinness World Records",
