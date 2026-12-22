@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-22",
+  "numero": 13,
+  "theme": "histoire",
+  "theme_libelle": "Histoire",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:histoire:0370",
+      "theme": "histoire",
+      "periode": null,
+      "question": "Combien d'années le règne de Louis XIV a-t-il duré, de 1643 à sa mort ?",
+      "unite": "ans",
+      "reponse": 72,
+      "min": 49,
+      "max": 4900,
+      "anecdote": "Roi à 4 ans, Louis XIV a connu le règne le plus long de l'histoire d'Europe, devant les 70 ans d'Élisabeth II.",
+      "source": {
+        "nom": "Hérodote.net, « Le Roi Soleil et la France à son apogée »",
+        "url": "https://www.herodote.net/Le_Roi_Soleil_et_la_France_a_son_apogee-synthese-192.php?resume=1",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:histoire:0375",
+      "theme": "histoire",
+      "periode": null,
+      "question": "Environ combien mesurait Napoléon Ier, en centimètres ?",
+      "unite": "centimètres",
+      "reponse": 169,
+      "min": 33,
+      "max": 3300,
+      "anecdote": "Ses 5 pieds 2 pouces français font environ 1,69 m, mais lus en pieds anglais ils donneraient un Napoléon de 1,57 m.",
+      "source": {
+        "nom": "Fondation Napoléon, « La taille de Napoléon »",
+        "url": "https://www.napoleon.org/histoire-des-2-empires/articles/la-taille-de-napoleon",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:histoire:0371",
+      "theme": "histoire",
+      "periode": null,
+      "question": "Combien pesait environ, en tonnes, l'ENIAC, l'un des premiers ordinateurs, achevé en 1945 ?",
+      "unite": "tonnes",
+      "reponse": 27,
+      "min": 0.4,
+      "max": 40,
+      "anecdote": "Il comptait 17 468 tubes à vide et consommait environ 150 kW.",
+      "source": {
+        "nom": "Wikipédia, « ENIAC »",
+        "url": "https://fr.wikipedia.org/wiki/ENIAC",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:histoire:0368",
+      "theme": "histoire",
+      "periode": null,
+      "question": "Combien pèse le célèbre masque funéraire en or de Toutânkhamon, en kilos ?",
+      "unite": "kilos",
+      "reponse": 10.23,
+      "min": 0.28,
+      "max": 28,
+      "anecdote": "Ce masque d'or pèse autant qu'un gros sac de pommes de terre et couvrait le visage d'un roi mort vers 19 ans.",
+      "source": {
+        "nom": "Wikipedia, « Mask of Tutankhamun »",
+        "url": "https://en.wikipedia.org/wiki/Mask_of_Tutankhamun",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:histoire:0366",
+      "theme": "histoire",
+      "periode": null,
+      "question": "Combien de prisonniers se trouvaient dans la Bastille le jour de sa prise, le 14 juillet 1789 ?",
+      "unite": "prisonniers",
+      "reponse": 7,
+      "min": 0.37,
+      "max": 37,
+      "anecdote": "Il y avait quatre faussaires, deux détenus jugés fous et un noble, le comte de Solages, enfermé à la demande de son père.",
+      "source": {
+        "nom": "Hérodote.net, « 14 juillet 1789 »",
+        "url": "https://www.herodote.net/14_juillet_1789-evenement-17890714.php",
+        "date": "2024"
+      }
+    }
+  ]
+}

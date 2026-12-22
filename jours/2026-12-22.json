@@ -54,19 +54,19 @@
       }
     },
     {
-      "id": "redige:insolite:0036",
+      "id": "redige:insolite:0132",
       "theme": "insolite",
       "periode": null,
-      "question": "Combien de kilomètres de pavés compte Paris-Roubaix 2026 pour la course masculine ?",
-      "unite": "km",
-      "reponse": 54.8,
-      "min": 0.78,
-      "max": 78,
-      "anecdote": "La Trouée d'Arenberg, le secteur le plus célèbre, aligne à elle seule 2,3 km de pavés.",
+      "question": "Combien de fois une crêpe a-t-elle été sautée en une minute, record Guinness établi à Sydney en 2012 ?",
+      "unite": "sauts",
+      "reponse": 140,
+      "min": 50,
+      "max": 5000,
+      "anecdote": "Brad Jolly a fait sauter sa crêpe plus de deux fois par seconde.",
       "source": {
-        "nom": "Tour Magazin – Paris-Roubaix 2026 : tous les détails sur le parcours",
-        "url": "https://www.tour-magazin.de/fr/professionnel-cyclisme/course-du-jour/paris-roubaix-france/paris-roubaix-tous-les-details-sur-le-parcours-de-la-classique-des-paves-2026/",
-        "date": "2026"
+        "nom": "Guinness World Records",
+        "url": "https://www.guinnessworldrecords.com/world-records/most-tosses-of-a-pancake-in-one-minute",
+        "date": "2012"
       }
     },
     {
