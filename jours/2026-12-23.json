@@ -6,83 +6,83 @@
   "periode": null,
   "questions": [
     {
-      "id": "manuel:0007",
+      "id": "redige:nature:0820",
       "theme": "nature",
       "periode": null,
-      "question": "Quelle est la longueur de la Loire, plus long fleuve de France ?",
+      "question": "Pendant combien de mois par an une marmotte des Alpes hiberne-t-elle, environ ?",
+      "unite": "mois",
+      "reponse": 6,
+      "min": 2.1,
+      "max": 210,
+      "anecdote": "Pendant ce long sommeil, elle perd environ un tiers de son poids, qu'elle puise dans sa graisse.",
+      "source": {
+        "nom": "Parc national de la Vanoise : livret « La tribu des marmottes »",
+        "url": "https://www3.vanoise-parcnational.fr/sites/vanoise-parcnational.fr/files/2025-07/Livret%20la%20tribu%20des%20marmottes.pdf",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:nature:0841",
+      "theme": "nature",
+      "periode": null,
+      "question": "Environ combien de volcans compte la chaîne des Puys, en Auvergne, inscrite à l'Unesco en 2018 ?",
+      "unite": "volcans",
+      "reponse": 80,
+      "min": 1.2,
+      "max": 120,
+      "anecdote": "Ils ont entre 8 400 et 95 000 ans : les plus jeunes ont surgi il n'y a pas si longtemps à l'échelle de la Terre.",
+      "source": {
+        "nom": "Ministère de la Culture : Patrimoine mondial de l'Unesco, une victoire volcanique",
+        "url": "https://www.culture.gouv.fr/Actualites/Patrimoine-mondial-de-l-Unesco-une-victoire-volcanique",
+        "date": "2018"
+      }
+    },
+    {
+      "id": "redige:nature:0821",
+      "theme": "nature",
+      "periode": null,
+      "question": "Le tonnerre gronde 30 secondes après l'éclair : à combien de kilomètres, environ, est l'orage ?",
       "unite": "km",
-      "reponse": 1006,
-      "min": 14,
-      "max": 1400,
-      "anecdote": "La Seine, deuxième, ne fait que 775 km.",
+      "reponse": 10,
+      "min": 2,
+      "max": 200,
+      "anecdote": "On divise les secondes par 3, car le son avance d'environ 1 km toutes les 3 secondes.",
       "source": {
-        "nom": "Sandre, via La Culture Générale",
-        "url": "https://www.laculturegenerale.com/plus-long-fleuve-france-loire/",
-        "date": ""
+        "nom": "Calcul d'après info.gouv.fr (Orages : comment se protéger ?) : secondes ÷ 3 = distance en km. 30 ÷ 3",
+        "url": "https://www.info.gouv.fr/actualite/orages-comment-se-proteger",
+        "date": "2025"
       }
     },
     {
-      "id": "redige:nature:0140",
+      "id": "redige:nature:0819",
       "theme": "nature",
       "periode": null,
-      "question": "Combien de pattes a le mille-pattes australien détenteur du record du monde ?",
-      "unite": "pattes",
-      "reponse": 1306,
-      "min": 930,
-      "max": 93000,
-      "anecdote": "Avant lui, le record était de 750 pattes, chez Illacme plenipes, un mille-pattes californien.",
+      "question": "Combien de cœurs une pieuvre possède-t-elle ?",
+      "unite": "cœurs",
+      "reponse": 3,
+      "min": 2.1,
+      "max": 210,
+      "anecdote": "Deux cœurs envoient le sang vers les branchies, le troisième le distribue au reste du corps.",
       "source": {
-        "nom": "Guinness World Records – Most legs on an animal",
-        "url": "https://www.guinnessworldrecords.com/world-records/76269-most-legs",
-        "date": "2021"
-      }
-    },
-    {
-      "id": "redige:nature:0142",
-      "theme": "nature",
-      "periode": null,
-      "question": "Quel âge avait Mathusalem, pin de Californie, en 2024 selon le Guinness des records ?",
-      "unite": "ans",
-      "reponse": 4856,
-      "min": 920,
-      "max": 92000,
-      "anecdote": "Il avait déjà germé vers 2832 av. J.-C., avant la construction des pyramides de Gizeh, et son emplacement exact est tenu secret.",
-      "source": {
-        "nom": "Guinness World Records – Oldest living tree species",
-        "url": "https://www.guinnessworldrecords.com/world-records/oldest-living-individual-tree-",
+        "nom": "Futura-Sciences : la pieuvre a-t-elle vraiment trois cœurs et neuf cerveaux ?",
+        "url": "https://www.futura-sciences.com/planete/questions-reponses/pieuvre-pieuvre-trois-coeurs-neuf-cerveaux-vrai-faux-20643/",
         "date": "2024"
       }
     },
     {
-      "id": "manuel:0006",
+      "id": "redige:nature:0838",
       "theme": "nature",
       "periode": null,
-      "question": "Quelle est l'altitude du mont Blanc selon la mesure de 2026 ?",
+      "question": "Quelle hauteur, en mètres, mesure le plus grand tournesol du monde (record Guinness, 2025) ?",
       "unite": "mètres",
-      "reponse": 4807.47,
-      "min": 260,
-      "max": 26000,
-      "anecdote": "Il a « grandi » de 1,88 m depuis 2023 : c'est sa calotte de neige et de glace qui varie, le sommet rocheux est vers 4 792 m.",
+      "reponse": 10.9,
+      "min": 0.29,
+      "max": 29,
+      "anecdote": "Cultivé dans l'Indiana, il égale une maison de trois étages et bat un record allemand de 9,17 m, vieux de onze ans.",
       "source": {
-        "nom": "Euronews, mesure du 14 octobre 2026",
-        "url": "https://fr.euronews.com/2026/10/14/le-mont-blanc-gagne-pres-de-deux-metres-et-culmine-desormais-a-4-80747-metres",
-        "date": "2026"
-      }
-    },
-    {
-      "id": "redige:nature:0139",
-      "theme": "nature",
-      "periode": null,
-      "question": "Quelle température record, en °C, a été mesurée à Vérargues (Hérault) le 28 juin 2019 ?",
-      "unite": "°C",
-      "reponse": 46,
-      "min": 1.2,
-      "max": 120,
-      "anecdote": "Ce jour-là, Vérargues a dépassé de 1,9 °C l'ancien record français de 44,1 °C, mesuré à Conqueyrac (Gard) en août 2003.",
-      "source": {
-        "nom": "Météo-France – Bilan climatique juin 2019",
-        "url": "https://donneespubliques.meteofrance.fr/donnees_libres/bulletins/BCMR/BCMR_11_201906.pdf",
-        "date": "2019"
+        "nom": "Guinness World Records : Tallest sunflower, 10,90 m (Alex Babich, 2025)",
+        "url": "https://www.guinnessworldrecords.com/world-records/tallest-sunflower",
+        "date": "2025"
       }
     }
   ]

@@ -7,83 +7,83 @@
   "bonus": true,
   "questions": [
     {
-      "id": "redige:musique:0417",
+      "id": "redige:musique:0893",
       "theme": "musique",
       "periode": null,
-      "question": "Environ combien de milliards de personnes ont regardé Live Aid à la télévision en 1985 ?",
-      "unite": "milliards de personnes",
-      "reponse": 1.9,
-      "min": 1.3,
-      "max": 130,
-      "anecdote": "Donné à Londres et Philadelphie le 13 juillet 1985, Live Aid aurait été suivi par près de 40 % de la population mondiale.",
+      "question": "De combien de degrés Michael Jackson se penche-t-il en avant dans sa danse de Smooth Criminal ?",
+      "unite": "degrés",
+      "reponse": 45,
+      "min": 2.3,
+      "max": 230,
+      "anecdote": "Ses chaussures brevetées s'accrochaient à une cheville sortant de la scène. Sans cela, un danseur plafonne à 25-30°.",
       "source": {
-        "nom": "Guinness World Records",
-        "url": "https://www.guinnessworldrecords.com/world-records/77835-largest-simultaneous-rock-concert-tv-audience",
-        "date": "1985"
+        "nom": "Yagnick, Tripathi et Mohindra, Journal of Neurosurgery: Spine (relayé par NPR et BBC)",
+        "url": "https://www.npr.org/sections/therecord/2018/05/22/613306407/michael-jacksons-gravity-defying-lean-continues-to-fascinate",
+        "date": "2018"
       }
     },
     {
-      "id": "redige:musique:0410",
+      "id": "redige:musique:0899",
       "theme": "musique",
       "periode": null,
-      "question": "Combien de milliards de vues « Baby Shark » totalisait-elle sur YouTube en février 2026 ?",
-      "unite": "milliards de vues",
-      "reponse": 16.64,
-      "min": 0.24,
-      "max": 24,
-      "anecdote": "Elle a dépassé Despacito en 2020, puis est devenue en janvier 2022 la première vidéo à franchir les 10 milliards de vues.",
+      "question": "À l'Eurovision, combien de personnes au maximum ont le droit d'être sur scène par chanson ?",
+      "unite": "personnes",
+      "reponse": 6,
+      "min": 4,
+      "max": 400,
+      "anecdote": "Le règlement interdit aussi les animaux vivants sur scène.",
       "source": {
-        "nom": "Guinness World Records",
-        "url": "https://www.guinnessworldrecords.com/world-records/95003-most-viewed-video-online",
+        "nom": "Eurovision.com, Rules of the Contest (UER)",
+        "url": "https://www.eurovision.com/newsroom/rules-of-the-contest/",
         "date": "2026"
       }
     },
     {
-      "id": "redige:musique:0413",
+      "id": "redige:musique:0896",
       "theme": "musique",
       "periode": null,
-      "question": "Combien d'heures a duré le plus long marathon de piano, record Guinness établi en 2022 ?",
-      "unite": "heures",
-      "reponse": 130,
-      "min": 47,
-      "max": 4700,
-      "anecdote": "Le pianiste roumain Thurzó Zoltán a joué pendant plus de cinq jours, du 19 au 25 septembre 2022, à Oradea.",
+      "question": "Combien de minutes dure environ le final en « na na na » de Hey Jude, des Beatles ?",
+      "unite": "minutes",
+      "reponse": 4,
+      "min": 0.057,
+      "max": 5.7,
+      "anecdote": "Ce final occupe plus de la moitié des 7 min 11 de la chanson, la plus longue sortie en single à l'époque (1968).",
       "source": {
-        "nom": "Guinness World Records",
-        "url": "https://guinnessworldrecords.com/world-records/longest-marathon-playing-keyboard-piano-by-an-individual",
-        "date": "2022"
-      }
-    },
-    {
-      "id": "redige:musique:0411",
-      "theme": "musique",
-      "periode": null,
-      "question": "Combien de festivaliers ont été accueillis aux Vieilles Charrues de Carhaix en juillet 2025 ?",
-      "unite": "festivaliers",
-      "reponse": 264000,
-      "min": 7100,
-      "max": 710000,
-      "anecdote": "Le festival breton est né en 1992. Son record est de 346 000 festivaliers, atteint en 2023.",
-      "source": {
-        "nom": "Gendarmerie nationale",
-        "url": "https://www.gendarmerie.interieur.gouv.fr/gendinfo/actualites/2025/les-gendarmes-finisteriens-ont-participe-a-la-securisation-du-festival-des-vieilles-charrues",
+        "nom": "Wikipédia, Hey Jude (avec Songfacts)",
+        "url": "https://en.wikipedia.org/wiki/Hey_Jude",
         "date": "2025"
       }
     },
     {
-      "id": "redige:musique:0419",
+      "id": "redige:musique:0804",
       "theme": "musique",
       "periode": null,
-      "question": "En août 2025, « Blinding Lights » dépasse combien de milliards d'écoutes sur Spotify, un record ?",
-      "unite": "milliards d'écoutes",
-      "reponse": 5,
-      "min": 0.91,
-      "max": 91,
-      "anecdote": "Sorti fin 2019, ce tube est devenu le 31 août 2025 le premier titre à franchir les 5 milliards d'écoutes sur Spotify.",
+      "question": "Combien de chansons le tout premier iPod, lancé par Apple en 2001, promettait-il de contenir ?",
+      "unite": "chansons",
+      "reponse": 1000,
+      "min": 29,
+      "max": 2900,
+      "anecdote": "Steve Jobs l'a présenté en le sortant de sa poche de jean, avec le slogan « 1 000 chansons dans votre poche », à 399 dollars.",
       "source": {
-        "nom": "Guinness World Records / Digital Music News (d'après Spotify)",
-        "url": "https://www.guinnessworldrecords.com/world-records/779361-first-track-to-reach-5-billion-streams-on-spotify",
-        "date": "2025"
+        "nom": "Apple Newsroom : Apple Presents iPod (23 octobre 2001)",
+        "url": "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/",
+        "date": "2001"
+      }
+    },
+    {
+      "id": "redige:musique:0420",
+      "theme": "musique",
+      "periode": null,
+      "question": "Environ combien de places assises compte l'Olympia, salle de concert mythique de Paris ?",
+      "unite": "places",
+      "reponse": 2000,
+      "min": 700,
+      "max": 70000,
+      "anecdote": "La salle actuelle a rouvert en 1997, reconstruite quelques mètres en arrière de l'ancienne, avec la façade d'origine conservée.",
+      "source": {
+        "nom": "Wikipédia (Olympia, Paris)",
+        "url": "https://fr.wikipedia.org/wiki/Olympia_(Paris)",
+        "date": "2026"
       }
     }
   ]
