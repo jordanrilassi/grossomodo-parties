@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-24",
+  "numero": 15,
+  "theme": "cinema",
+  "theme_libelle": "Cinéma",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:cinema:0856",
+      "theme": "cinema",
+      "periode": null,
+      "question": "Combien de centimètres mesurait Kenny Baker, l'acteur caché dans le robot R2-D2 de Star Wars ?",
+      "unite": "cm",
+      "reponse": 112,
+      "min": 10,
+      "max": 170,
+      "anecdote": "Personne ne voyait son visage, et pourtant il a joué R2-D2 dans six films Star Wars.",
+      "source": {
+        "nom": "NPR",
+        "url": "https://www.npr.org/sections/thetwo-way/2016/08/13/489908274/star-wars-actor-kenny-baker-who-played-r2-d2-has-died",
+        "date": "2016"
+      }
+    },
+    {
+      "id": "redige:cinema:0781",
+      "theme": "cinema",
+      "periode": null,
+      "question": "Combien d'heures faut-il pour regarder les 8 films Harry Potter à la suite, sans aucune pause ?",
+      "unite": "heures",
+      "reponse": 19.65,
+      "min": 1.1,
+      "max": 110,
+      "anecdote": "Presque 20 heures d'affilée : il resterait à peine 4 heures et demie pour dormir dans la journée.",
+      "source": {
+        "nom": "Calcul : 1 179 minutes au total pour les 8 films (Wikipedia, Harry Potter film series) ÷ 60 = 19,65 h",
+        "url": "https://en.wikipedia.org/wiki/Harry_Potter_(film_series)",
+        "date": "2011"
+      }
+    },
+    {
+      "id": "redige:cinema:0861",
+      "theme": "cinema",
+      "periode": null,
+      "question": "Quel âge avait Louis de Funès à la sortie du Gendarme de Saint-Tropez, le film qui l'a rendu célèbre ?",
+      "unite": "ans",
+      "reponse": 50,
+      "min": 3.1,
+      "max": 65,
+      "anecdote": "Avant d'être une star, il a tourné dans de nombreux films en petits rôles et joué du piano dans des bars.",
+      "source": {
+        "nom": "Wikipédia, Louis de Funès (né le 31 juillet 1914) et Le Gendarme de Saint-Tropez (sorti le 9 septembre 1964)",
+        "url": "https://fr.wikipedia.org/wiki/Louis_de_Fun%C3%A8s",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:cinema:0855",
+      "theme": "cinema",
+      "periode": null,
+      "question": "Combien de secondes un lauréat des Oscars a-t-il pour son discours avant que l'orchestre ne joue ?",
+      "unite": "secondes",
+      "reponse": 45,
+      "min": 32,
+      "max": 3200,
+      "anecdote": "En 2025, Adrien Brody a parlé 5 min 36 s et a lancé « Coupez la musique, s'il vous plaît ! ».",
+      "source": {
+        "nom": "News24 (consignes de l'Académie aux nommés, 2025)",
+        "url": "https://www.news24.com/life/arts-and-entertainment/film/inspirational-but-brief-oscars-give-nominees-45-second-speech-limit-ahead-of-ceremony-20250226",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:cinema:0859",
+      "theme": "cinema",
+      "periode": null,
+      "question": "Combien de calories brûle-t-on en regardant le film d'horreur Shining, selon une étude anglaise de 2012 ?",
+      "unite": "kcal",
+      "reponse": 184,
+      "min": 67,
+      "max": 6700,
+      "anecdote": "Shining a battu les 9 autres films d'horreur testés, dont Les Dents de la mer (161 kcal), sans doute grâce à l'adrénaline.",
+      "source": {
+        "nom": "UPI (étude de l'université de Westminster pour LOVEFiLM)",
+        "url": "https://www.upi.com/Odd_News/2012/10/29/Study-Horror-films-burn-calories/84891351543588/",
+        "date": "2012"
+      }
+    }
+  ]
+}
