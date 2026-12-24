@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-25",
+  "numero": 16,
+  "theme": "noel",
+  "theme_libelle": "Spécial Noël",
+  "periode": "noel",
+  "questions": [
+    {
+      "id": "redige:noel:0671",
+      "theme": "insolite",
+      "periode": "noel",
+      "question": "En Provence, combien de desserts différents met-on sur la table le soir de Noël, selon la tradition ?",
+      "unite": "desserts",
+      "reponse": 13,
+      "min": 0.35,
+      "max": 35,
+      "anecdote": "Treize, comme Jésus et ses 12 apôtres. Et il faut goûter à tous pour avoir de la chance toute l'année !",
+      "source": {
+        "nom": "Marseille Tourisme",
+        "url": "https://www.marseille-tourisme.com/vivez-marseille-blog/le-blog-marseille-a-la-carte/les-13-desserts-de-noel/",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:noel:0993",
+      "theme": "insolite",
+      "periode": "noel",
+      "question": "Combien de grammes prend-on vraiment pendant les fêtes, en moyenne, selon une étude américaine ?",
+      "unite": "grammes",
+      "reponse": 370,
+      "min": 19,
+      "max": 1900,
+      "anecdote": "Les volontaires pensaient avoir pris 1,4 kg de plus que la réalité, et ces grammes-là ne partaient pas ensuite.",
+      "source": {
+        "nom": "Yanovski et al., « A prospective study of holiday weight gain », NEJM (confirmé par NICHD/NIH)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10727591/",
+        "date": "2000"
+      }
+    },
+    {
+      "id": "redige:noel:0118",
+      "theme": "insolite",
+      "periode": "noel",
+      "question": "Quel budget moyen les Français comptaient-ils consacrer à leurs cadeaux de Noël en 2026, en euros ?",
+      "unite": "euros",
+      "reponse": 340,
+      "min": 120,
+      "max": 12000,
+      "anecdote": "Le budget monte de 43 € sur un an, mais on offre moins de cadeaux : 7 en moyenne contre 9 l'an dernier.",
+      "source": {
+        "nom": "Moneyvox, d'après le baromètre Cofidis/CSA Research",
+        "url": "https://www.moneyvox.fr/votre-argent/actualites/111507/noel-2026-les-francais-prets-a-depenser-340-euros-pour-les-cadeaux-13-vont-reduire-leur-budget-alimentaire",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:noel:1000",
+      "theme": "insolite",
+      "periode": "noel",
+      "question": "Environ combien de lettres le Père Noël reçoit-il chaque année, en France et du monde entier ?",
+      "unite": "lettres",
+      "reponse": 1200000,
+      "min": 18000,
+      "max": 1800000,
+      "anecdote": "À Libourne, près de Bordeaux, une soixantaine de lutins de La Poste y répondent. Et pas besoin de timbre !",
+      "source": {
+        "nom": "WIT FM, d'après La Poste (secrétariat du Père Noël)",
+        "url": "https://www.witfm.fr/libourne-le-secretariat-du-pere-noel-est-desormais-ouvert",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:noel:0666",
+      "theme": "insolite",
+      "periode": "noel",
+      "question": "Une dinde de Noël pèse environ 5 kg. Combien de kilos pesait la plus grosse du monde, prête à cuire ?",
+      "unite": "kg",
+      "reponse": 39.09,
+      "min": 1.7,
+      "max": 53,
+      "anecdote": "Elle s'appelait Tyson et pesait à peu près autant qu'un enfant de 12 ans. Elle a été vendue 4 400 livres aux enchères en 1989.",
+      "source": {
+        "nom": "Guinness World Records, heaviest turkey",
+        "url": "https://www.guinnessworldrecords.com/world-records/70769-heaviest-turkey",
+        "date": "1989"
+      }
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-25",
+  "numero": 16,
+  "theme": "corps",
+  "theme_libelle": "Corps humain",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:corps:0383",
+      "theme": "corps",
+      "periode": null,
+      "question": "Quelle longueur, en mètres, mesure en moyenne l'intestin grêle d'un adulte, une fois déplié ?",
+      "unite": "mètres",
+      "reponse": 6,
+      "min": 0.084,
+      "max": 8.4,
+      "anecdote": "Il est replié dans le ventre, mais déplié il serait plus long qu'une camionnette !",
+      "source": {
+        "nom": "Vidal",
+        "url": "https://www.vidal.fr/sante/nutrition/corps-aliments/digestion-aliments/intestin-grele.html",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:corps:0844",
+      "theme": "corps",
+      "periode": null,
+      "question": "Combien de secondes dure un bâillement en moyenne ?",
+      "unite": "secondes",
+      "reponse": 6,
+      "min": 0.31,
+      "max": 31,
+      "anecdote": "Il peut durer de 3,5 secondes à bien plus, et il se transmet même en regardant une vidéo.",
+      "source": {
+        "nom": "Robert Provine, American Scientist (« Yawning »), recoupé avec Gallup et al.",
+        "url": "https://www.americanscientist.org/sites/americanscientist.org/files/200510314450_646.pdf",
+        "date": "2005"
+      }
+    },
+    {
+      "id": "redige:corps:0210",
+      "theme": "corps",
+      "periode": null,
+      "question": "Quel poids, en kilos, Hafþór Björnsson a-t-il soulevé lors de son record Guinness de 2025 ?",
+      "unite": "kilos",
+      "reponse": 510,
+      "min": 14,
+      "max": 1400,
+      "anecdote": "Il a battu son propre record de 505 kg, établi seulement six semaines plus tôt, en juillet 2025 en Bavière.",
+      "source": {
+        "nom": "Guinness World Records – Heaviest deadlift (male)",
+        "url": "https://www.guinnessworldrecords.com/world-records/heaviest-deadlift",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:corps:0958",
+      "theme": "corps",
+      "periode": null,
+      "question": "Combien de dents de lait la petite souris peut-elle récupérer en tout chez un enfant ?",
+      "unite": "dents",
+      "reponse": 20,
+      "min": 3.7,
+      "max": 370,
+      "anecdote": "Les dents définitives qui les remplacent sont plus nombreuses : un adulte en a 32, dents de sagesse comprises.",
+      "source": {
+        "nom": "UFSBD – Fiche dents de lait et dents définitives",
+        "url": "https://www.ufsbd.fr/wp-content/uploads/2013/08/fiche-dents-laits-definitives.pdf",
+        "date": "2013"
+      }
+    },
+    {
+      "id": "redige:corps:0386",
+      "theme": "corps",
+      "periode": null,
+      "question": "Combien pèse en moyenne la peau d'un adulte, notre organe le plus lourd, en kilos ?",
+      "unite": "kilos",
+      "reponse": 4,
+      "min": 2.6,
+      "max": 260,
+      "anecdote": "La peau pèse environ le double, voire le triple, du cerveau adulte (près de 1,4 kg).",
+      "source": {
+        "nom": "Pourquoi Docteur",
+        "url": "https://www.pourquoidocteur.fr/Articles/Question-d-actu/23543-Greffe-peau-organe-vital-de-4-kilos",
+        "date": "2015"
+      }
+    }
+  ]
+}
