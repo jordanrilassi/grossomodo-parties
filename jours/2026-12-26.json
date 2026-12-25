@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-26",
+  "numero": 17,
+  "theme": "sport",
+  "theme_libelle": "Sport",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:sport:0805",
+      "theme": "sport",
+      "periode": null,
+      "question": "Quel âge avait Hiromu Inada, plus vieux finisseur de l'Ironman d'Hawaï, à l'arrivée en 2018 ?",
+      "unite": "ans",
+      "reponse": 85,
+      "min": 3.1,
+      "max": 110,
+      "anecdote": "À 85 ans, il a enchaîné 3,8 km de nage, 180 km de vélo et un marathon en 16 h 53.",
+      "source": {
+        "nom": "Guinness World Records – Oldest person to complete the IRONMAN 140.6 World Championship (male)",
+        "url": "https://www.guinnessworldrecords.com/world-records/oldest-person-to-complete-the-hawaiian-ironman",
+        "date": "2018"
+      }
+    },
+    {
+      "id": "redige:sport:0240",
+      "theme": "sport",
+      "periode": null,
+      "question": "Combien de points Wilt Chamberlain a-t-il marqués dans un match NBA en 1962, un record jamais battu ?",
+      "unite": "points",
+      "reponse": 100,
+      "min": 36,
+      "max": 3600,
+      "anecdote": "Le joueur qui s'en est le plus approché est Bam Adebayo, avec 83 points en mars 2026. Kobe Bryant en avait marqué 81 en 2006.",
+      "source": {
+        "nom": "NBA.com – Wilt Chamberlain scores 100",
+        "url": "https://www.nba.com/history/top-moments/1962-wilt-chamberlain-100-points",
+        "date": "1962"
+      }
+    },
+    {
+      "id": "redige:sport:0980",
+      "theme": "sport",
+      "periode": null,
+      "question": "À quelle hauteur, en mètres, est fixé un panier de basket, du sol au cercle ?",
+      "unite": "mètres",
+      "reponse": 3.05,
+      "min": 0.083,
+      "max": 8.3,
+      "anecdote": "Cette hauteur date de 1891 : l'inventeur du basket avait accroché des paniers à pêches au balcon d'un gymnase.",
+      "source": {
+        "nom": "Wikipédia, Basket (basketball), d'après les règlements de la NBA et de la FIBA",
+        "url": "https://en.wikipedia.org/wiki/Basket_(basketball)",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sport:0809",
+      "theme": "sport",
+      "periode": null,
+      "question": "Quel âge avait la plus jeune athlète des Jeux de Paris 2024, une skateuse ?",
+      "unite": "ans",
+      "reponse": 11,
+      "min": 7.8,
+      "max": 120,
+      "anecdote": "Née le 11 août 2012, elle a fêté ses 12 ans le jour de la clôture des Jeux, face à des adversaires bien plus âgées.",
+      "source": {
+        "nom": "Olympics.com – Zheng Haohao, 11 ans, étoile montante du skateboard chinois",
+        "url": "https://olympics.com/en/news/paris-2024-skateboarding-eleven-year-old-chinese-rising-star-zheng-haohao-is-enjoying-the-ride",
+        "date": "2024"
+      }
+    },
+    {
+      "id": "redige:sport:0942",
+      "theme": "sport",
+      "periode": null,
+      "question": "Jusqu'à combien de kilos un pilote de F1 peut-il perdre en sueur pendant un seul Grand Prix ?",
+      "unite": "kg",
+      "reponse": 4,
+      "min": 0.22,
+      "max": 22,
+      "anecdote": "Après la course, la FIA pèse les pilotes pour vérifier qu'ils respectent encore le poids minimum imposé.",
+      "source": {
+        "nom": "Formula1.com, « Fit for F1 : why nutrition is so important »",
+        "url": "https://www.formula1.com/en/latest/article.fit-for-f1-why-nutrition-is-so-important-for-formula-1-drivers.1kODg9YslcgdxBgKZT8FQ5.html",
+        "date": "2023"
+      }
+    }
+  ]
+}

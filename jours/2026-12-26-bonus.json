@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-26",
+  "numero": 17,
+  "theme": "france",
+  "theme_libelle": "La France",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:france:0960",
+      "theme": "france",
+      "periode": null,
+      "question": "Combien de grammes peut peser au maximum une boule de pétanque de compétition ?",
+      "unite": "grammes",
+      "reponse": 800,
+      "min": 300,
+      "max": 30000,
+      "anecdote": "Le poids est gravé sur chaque boule, et une boule usée ne doit pas avoir perdu plus de 15 grammes.",
+      "source": {
+        "nom": "Fédération internationale de pétanque (FIPJP), règlement d'agrément des boules",
+        "url": "https://fipjp.org/images/pdf/2023/reglement_agrement_boulesF.pdf",
+        "date": "2023"
+      }
+    },
+    {
+      "id": "redige:france:0936",
+      "theme": "france",
+      "periode": null,
+      "question": "En dormant chaque nuit dans une commune différente, combien d'années pour faire toutes les communes de France en 2025 ?",
+      "unite": "ans",
+      "reponse": 95.5,
+      "min": 2.7,
+      "max": 270,
+      "anecdote": "Le voyage raccourcit : avec les fusions, la France a perdu 60 communes en un an, entre 2024 et 2025.",
+      "source": {
+        "nom": "Calcul : 34 875 communes au 1er janvier 2025 ÷ 365,25 nuits par an (DGCL, BIS n°195 ; Vie-publique)",
+        "url": "https://www.vie-publique.fr/en-bref/298350-collectivites-34-875-communes-au-1er-janvier-2025",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:france:0962",
+      "theme": "france",
+      "periode": null,
+      "question": "En 2026, combien d'euros de péage paie une voiture pour aller de Paris à Marseille par l'autoroute ?",
+      "unite": "euros",
+      "reponse": 69,
+      "min": 0.96,
+      "max": 96,
+      "anecdote": "Les péages ont augmenté de 0,86 % en moyenne au 1er février 2026, la plus faible hausse depuis 2021.",
+      "source": {
+        "nom": "Mondial.paris (tarifs péages 2026), recoupé avec Ulys (Vinci Autoroutes)",
+        "url": "https://mondial.paris/actualites/auto-pratique/prix-des-peages-2026-hausse-des-tarifs-des-autoroutes-des-fevrier-53179.html",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:france:0933",
+      "theme": "france",
+      "periode": null,
+      "question": "Construite pour l'Exposition universelle de 1889, la tour Eiffel ne devait rester debout que combien d'années ?",
+      "unite": "ans",
+      "reponse": 20,
+      "min": 3.8,
+      "max": 380,
+      "anecdote": "Sauvée par la TSF : ses antennes l'ont rendue trop utile pour la démonter en 1909. Sa concession a été prolongée de 70 ans.",
+      "source": {
+        "nom": "Site officiel de la tour Eiffel (SETE)",
+        "url": "https://www.toureiffel.paris/en/news/130-years/how-did-radio-save-tower",
+        "date": "2019"
+      }
+    },
+    {
+      "id": "redige:france:0934",
+      "theme": "france",
+      "periode": null,
+      "question": "Quelle longueur, en mètres, mesure le nez de la statue de la Liberté, œuvre du Français Bartholdi ?",
+      "unite": "mètres",
+      "reponse": 1.37,
+      "min": 0.97,
+      "max": 97,
+      "anecdote": "Son index mesure 2,44 m, plus long qu'un lit double !",
+      "source": {
+        "nom": "National Park Service, Statue Statistics",
+        "url": "https://www.nps.gov/stli/historyculture/statue-statistics.htm",
+        "date": "2024"
+      }
+    }
+  ]
+}
