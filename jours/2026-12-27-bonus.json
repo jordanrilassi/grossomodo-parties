@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-27",
+  "numero": 18,
+  "theme": "quotidien",
+  "theme_libelle": "Vie quotidienne",
+  "periode": null,
+  "bonus": true,
+  "questions": [
+    {
+      "id": "redige:quotidien:0506",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de Livrets A étaient ouverts en France fin 2025, en millions ?",
+      "unite": "millions de livrets",
+      "reponse": 58,
+      "min": 0.87,
+      "max": 87,
+      "anecdote": "Cela fait environ 8 Livrets A pour 10 habitants, bébés compris : la France compte à peu près 69 millions de personnes.",
+      "source": {
+        "nom": "Banque de France, rapport sur l'épargne réglementée 2025",
+        "url": "https://www.banque-france.fr/fr/actualites/rapport-sur-lepargne-reglementee-2025",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0705",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "En 2010, combien de minutes par semaine un citadin adulte passait-il en moyenne à faire ses courses, hors trajets ?",
+      "unite": "minutes",
+      "reponse": 161,
+      "min": 8.8,
+      "max": 880,
+      "anecdote": "Cela fait environ 23 minutes par jour en moyenne, et 30 minutes en comptant le trajet jusqu'au magasin.",
+      "source": {
+        "nom": "Insee Première n° 1533, « Le temps des courses depuis 1974 »",
+        "url": "https://www.insee.fr/fr/statistiques/1283695",
+        "date": "2010"
+      }
+    },
+    {
+      "id": "redige:quotidien:0507",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de stations-service la France comptait-elle fin 2025 ?",
+      "unite": "stations",
+      "reponse": 10764,
+      "min": 3900,
+      "max": 390000,
+      "anecdote": "Elles étaient près de 47 500 en 1975 : il en reste plus de quatre fois moins.",
+      "source": {
+        "nom": "UFIP Énergies et Mobilités, via Connaissance des énergies",
+        "url": "https://www.connaissancedesenergies.org/questions-et-reponses-energies/combien-y-t-il-de-stations-service-en-france",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0832",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de lessives un foyer français lance-t-il environ chaque année, en moyenne ?",
+      "unite": "cycles de lavage par an",
+      "reponse": 200,
+      "min": 37,
+      "max": 3700,
+      "anecdote": "Cela fait près de 4 machines par semaine, pour chaque foyer, toute l'année.",
+      "source": {
+        "nom": "ADEME, Agir pour la transition (Panel ElecDom)",
+        "url": "https://agirpourlatransition.ademe.fr/particuliers/amenager-maison/entretenir/entretien-linge-conseils-sante-environnement",
+        "date": "2025"
+      }
+    },
+    {
+      "id": "redige:quotidien:0514",
+      "theme": "quotidien",
+      "periode": null,
+      "question": "Combien de pas un adulte français de 18 à 64 ans fait-il en moyenne par jour (baromètre 2015) ?",
+      "unite": "pas par jour",
+      "reponse": 7525,
+      "min": 5200,
+      "max": 520000,
+      "anecdote": "En 2012, la moyenne était de 9 017 pas ; en 2015, 78 % des 18-64 ans n'atteignaient pas les 10 000 pas recommandés.",
+      "source": {
+        "nom": "Baromètre Assureurs Prévention (IRMES), via Le Quotidien du Médecin",
+        "url": "https://pediatrie.lequotidiendumedecin.fr/archives/en-trois-ans-les-jeunes-ont-fait-20-dactivite-physique-en-moins-et-les-seniors-7",
+        "date": "2015"
+      }
+    }
+  ]
+}

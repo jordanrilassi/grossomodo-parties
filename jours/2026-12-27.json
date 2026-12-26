@@ -1,0 +1,89 @@
+{
+  "date": "2026-12-27",
+  "numero": 18,
+  "theme": "melange",
+  "theme_libelle": "Mélange",
+  "periode": null,
+  "questions": [
+    {
+      "id": "redige:nature:0979",
+      "theme": "nature",
+      "periode": null,
+      "question": "En août, quelle est en moyenne la température de l'eau de mer à Saint-Malo ?",
+      "unite": "°C",
+      "reponse": 18,
+      "min": 0.51,
+      "max": 51,
+      "anecdote": "À Brest, l'eau atteint en moyenne environ 17 °C en août, soit à peu près un degré de moins qu'à Saint-Malo.",
+      "source": {
+        "nom": "Cabaigne, température de la mer à Saint-Malo en août (normales saisonnières)",
+        "url": "https://www.cabaigne.net/france/bretagne/saint-malo/mois/aout/",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:livres:0571",
+      "theme": "livres",
+      "periode": null,
+      "question": "Dans « Fahrenheit 451 », le papier brûle à 451 °F. Cela fait combien de degrés Celsius ?",
+      "unite": "°C",
+      "reponse": 232.8,
+      "min": 3.5,
+      "max": 350,
+      "anecdote": "Le titre annonce la température où le papier s'enflamme, mais des experts la contestent.",
+      "source": {
+        "nom": "Slate, « Does Paper Really Burn at 451 Degrees Fahrenheit? »",
+        "url": "https://www.slate.com/articles/health_and_science/explainer/2012/06/ray_bradbury_death_does_paper_really_burn_at_451_degrees_fahrenheit_.html",
+        "date": "2012"
+      }
+    },
+    {
+      "id": "redige:vacances:0930",
+      "theme": "vacances",
+      "periode": null,
+      "question": "Au musée, combien de secondes un visiteur regarde-t-il une œuvre, en moyenne (étude de 2017) ?",
+      "unite": "secondes",
+      "reponse": 29,
+      "min": 5.7,
+      "max": 570,
+      "anecdote": "Une étude de 2001 au Metropolitan Museum de New York trouvait déjà environ 27 secondes : le temps devant une œuvre n'a guère changé.",
+      "source": {
+        "nom": "Smith, Smith & Tinio, Psychology of Aesthetics, Creativity, and the Arts (2017)",
+        "url": "https://digitalcommons.montclair.edu/educ-fdns-facpubs/106",
+        "date": "2017"
+      }
+    },
+    {
+      "id": "redige:monde:0157",
+      "theme": "monde",
+      "periode": null,
+      "question": "Combien de personnes parlent français dans le monde, selon le rapport 2026 de l'OIF ?",
+      "unite": "millions de personnes",
+      "reponse": 396,
+      "min": 20,
+      "max": 2000,
+      "anecdote": "Le français est la 4e langue la plus parlée au monde, et 65 % de ses locuteurs vivent en Afrique.",
+      "source": {
+        "nom": "OIF, rapport « La langue française dans le monde » 2026 (synthèse)",
+        "url": "https://www.francophonie.org/sites/default/files/2026-04/Synthese_rapport_Langue_francaise_dans_le_monde_2026.pdf",
+        "date": "2026"
+      }
+    },
+    {
+      "id": "redige:gastronomie:0723",
+      "theme": "gastronomie",
+      "periode": null,
+      "question": "Combien de minutes par jour un adulte en France passe-t-il en moyenne à faire la cuisine (Insee, 2010) ?",
+      "unite": "minutes",
+      "reponse": 53,
+      "min": 37,
+      "max": 3700,
+      "anecdote": "En 1986, on cuisinait encore 1 h 11 par jour : 18 minutes de moins en 25 ans.",
+      "source": {
+        "nom": "Insee Première n°1417, Le temps de l'alimentation en France",
+        "url": "https://www.insee.fr/fr/statistiques/1281016",
+        "date": "2010"
+      }
+    }
+  ]
+}
